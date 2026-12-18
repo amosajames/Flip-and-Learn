@@ -1,0 +1,627 @@
+{
+  "key": "DMV_CA",
+  "blueprint": {
+    "issuer": "California Department of Motor Vehicles",
+    "outline": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/",
+    "domains": {
+      "signals": [
+        "Signals and signs",
+        25
+      ],
+      "rightofway": [
+        "Right-of-way and sharing the road",
+        25
+      ],
+      "lanes": [
+        "Lanes, turns, and merging",
+        25
+      ],
+      "safety": [
+        "Defensive driving and weather",
+        25
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "dmv-ca-study-001",
+      "level": 1,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "A traffic signal is flashing red. What do you do before crossing?",
+      "choices": [
+        "Come to a complete stop, then go only when it is safe.",
+        "Slow down but keep rolling.",
+        "Stop only if a vehicle is approaching.",
+        "Wait for the flashing signal to turn green."
+      ],
+      "correctIndex": 0,
+      "answer": "Come to a complete stop, then go only when it is safe.",
+      "fullExplanation": "A flashing red light requires a full stop. After you stop, check for people and traffic before proceeding when it is safe.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Contrast a flashing yellow light, which calls for caution but not an automatic stop. Flashing does not mean the same thing for every color."
+      }
+    },
+    {
+      "id": "dmv-ca-study-002",
+      "level": 2,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "Your right-turn lane has a red right arrow. There is no separate no-turn-on-red sign. May you turn right after stopping?",
+      "choices": [
+        "Yes, if the crosswalk is empty.",
+        "Yes, if there is no cross traffic.",
+        "No, wait for a signal that permits your turn.",
+        "Yes, if a driver behind you signals right."
+      ],
+      "correctIndex": 2,
+      "answer": "No, wait for a signal that permits your turn.",
+      "fullExplanation": "A red arrow itself prohibits the turn it points to. Stay stopped until a green signal or green arrow allows the turn.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Do not apply the ordinary circular-red rule to a red arrow. A right turn on a circular red is possible only after stopping, if not prohibited and if it is safe to yield and turn."
+      }
+    },
+    {
+      "id": "dmv-ca-study-003",
+      "level": 3,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "Your light is green, but traffic on the far side is backed up. There is no room for your car beyond the intersection. What should you do?",
+      "choices": [
+        "Enter and wait in the crosswalk.",
+        "Stay before the intersection until the far side has room.",
+        "Enter if a driver behind you honks.",
+        "Follow the car ahead and stop wherever it stops."
+      ],
+      "correctIndex": 1,
+      "answer": "Stay before the intersection until the far side has room.",
+      "fullExplanation": "A green light does not let you block the intersection. Wait on your side until your entire car can clear it.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Look beyond the intersection before starting. A car-length opening is only useful if it will still be open by the time you reach it."
+      }
+    },
+    {
+      "id": "dmv-ca-study-004",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "You are already partway through a permitted left turn when the green arrow changes to a steady yellow arrow. The path is clear. What should you do?",
+      "choices": [
+        "Stop in the intersection until the next green arrow.",
+        "Shift into reverse and return to the stop line.",
+        "Accelerate sharply so you beat the light.",
+        "Carefully finish the turn."
+      ],
+      "correctIndex": 3,
+      "answer": "Carefully finish the turn.",
+      "fullExplanation": "The steady yellow arrow warns that the protected turn is ending. If you are already in the intersection, complete the turn cautiously.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "If you are still before the intersection and can stop safely, stop instead. The right response depends on where you are when the yellow arrow appears."
+      }
+    },
+    {
+      "id": "dmv-ca-study-005",
+      "level": 1,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "Two cars at right angles reach a four-way stop together. You are one driver and the other car is on your right. Both intend to go straight. Who goes first?",
+      "choices": [
+        "Whoever has the larger car.",
+        "The other car, after stopping and checking that it is safe.",
+        "You, because you are going straight.",
+        "Both cars enter at once."
+      ],
+      "correctIndex": 1,
+      "answer": "The other car, after stopping and checking that it is safe.",
+      "fullExplanation": "Both drivers must stop. When vehicles arrive together, yield to the one on your right.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "First arrival usually goes first at an all-way stop. The vehicle-on-the-right rule resolves a tie; it does not replace observing and yielding to pedestrians."
+      }
+    },
+    {
+      "id": "dmv-ca-study-006",
+      "level": 2,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "A pedestrian has already started crossing at an ordinary street corner with an unmarked crosswalk. What should you do?",
+      "choices": [
+        "Continue because there are no painted lines.",
+        "Honk, then drive around the pedestrian.",
+        "Slow but keep moving through the crossing.",
+        "Stop and let the pedestrian cross safely."
+      ],
+      "correctIndex": 3,
+      "answer": "Stop and let the pedestrian cross safely.",
+      "fullExplanation": "Drivers yield to pedestrians crossing at marked or unmarked crosswalks. Paint is not what gives the pedestrian priority here.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Watch the corners on both sides before a turn. A pedestrian can enter your path from the side even when the road straight ahead looks clear."
+      }
+    },
+    {
+      "id": "dmv-ca-study-007",
+      "level": 3,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "You approach the dead-end leg of a T intersection with no signs. A bicyclist is coming along the through road. What should you do?",
+      "choices": [
+        "Yield to the bicyclist before entering the through road.",
+        "Turn first because you arrived at the corner earlier.",
+        "Enter halfway and make the bicyclist go around.",
+        "Turn first because bicycles do not have priority."
+      ],
+      "correctIndex": 0,
+      "answer": "Yield to the bicyclist before entering the through road.",
+      "fullExplanation": "At an uncontrolled T intersection, traffic on the continuing road has priority. That applies to the bicyclist as well as to drivers.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Identify which road actually ends. The shape of the intersection, not the size or speed of a vehicle, determines which approach must yield."
+      }
+    },
+    {
+      "id": "dmv-ca-study-008",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "An ambulance with its siren and red lights on approaches as you are already inside an intersection. What should you do?",
+      "choices": [
+        "Stop in the middle so it can steer around.",
+        "Turn left into the nearest available lane.",
+        "Clear the intersection, then pull to the right when safe and stop.",
+        "Keep driving normally because you were there first."
+      ],
+      "correctIndex": 2,
+      "answer": "Clear the intersection, then pull to the right when safe and stop.",
+      "fullExplanation": "Do not stop in the middle of the intersection. Continue through, then move to the right edge when it is safe and stop until the emergency vehicle passes.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Sharing the road and emergency vehicles",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road-cont1/",
+        "note": "An open intersection gives responders room to choose a path. Do not assume one emergency vehicle is the last; check before rejoining traffic."
+      }
+    },
+    {
+      "id": "dmv-ca-study-009",
+      "level": 1,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "What do ordinary broken white lines between two lanes usually tell you?",
+      "choices": [
+        "The lanes move in opposite directions.",
+        "The lanes move in the same direction.",
+        "Each line is a permanent lane barrier.",
+        "Only buses may travel next to these lines."
+      ],
+      "correctIndex": 1,
+      "answer": "The lanes move in the same direction.",
+      "fullExplanation": "Broken white lane lines separate lanes traveling in the same direction. Check that it is safe before changing lanes.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Yellow center markings generally separate opposite directions of travel. Look at both the color and the line pattern before deciding how to move."
+      }
+    },
+    {
+      "id": "dmv-ca-study-010",
+      "level": 2,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "Your mirror shows a clear lane to the left. What is still needed before you move left?",
+      "choices": [
+        "Look briefly over your left shoulder and make sure the gap is safe.",
+        "Look only at your speedometer.",
+        "Turn your body and steer left while looking back.",
+        "Move left first, then check the lane."
+      ],
+      "correctIndex": 0,
+      "answer": "Look briefly over your left shoulder and make sure the gap is safe.",
+      "fullExplanation": "A side mirror can miss a vehicle beside and just behind you. In addition to signaling and checking your mirrors, look briefly over the shoulder on the side you are moving toward.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Check for motorcycles and bicycles as well as cars. Turn your head without pulling the steering wheel or drifting into the next lane."
+      }
+    },
+    {
+      "id": "dmv-ca-study-011",
+      "level": 3,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "You are preparing a right turn at an intersection with a conventional on-street bicycle lane. A bicyclist is next to your car heading straight. What is the safe approach?",
+      "choices": [
+        "Turn across the bicyclist’s path from your current lane.",
+        "Use the bicycle lane now so the bicyclist can’t overtake you.",
+        "Let the bicyclist go ahead; check again, then merge near the corner only when safe.",
+        "Sound your horn and require the bicyclist to stop."
+      ],
+      "correctIndex": 2,
+      "answer": "Let the bicyclist go ahead; check again, then merge near the corner only when safe.",
+      "fullExplanation": "Yield before crossing into the bike lane. California permits entry to make a turn within 200 feet of the intersection, but that does not give you priority over a cyclist already using it.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Check your right blind spot again before moving over. A dashed approach marking does not mean the bike lane is empty or that cyclists must yield to you."
+      }
+    },
+    {
+      "id": "dmv-ca-study-012",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "You qualify to use a carpool lane, but two solid white lines separate it from your lane. How should you enter?",
+      "choices": [
+        "Cross both lines if no vehicle is close.",
+        "Cross after signaling briefly.",
+        "Drive with one wheel over the lines until there is a gap.",
+        "Wait for a designated opening and make a safe lane change there."
+      ],
+      "correctIndex": 3,
+      "answer": "Wait for a designated opening and make a safe lane change there.",
+      "fullExplanation": "Do not change lanes across double solid white lines. Wait for a designated entry, where the markings allow you to cross.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Lane eligibility and permission to cross a boundary are separate. Even a driver eligible for the lane must still enter and exit at designated points."
+      }
+    },
+    {
+      "id": "dmv-ca-study-013",
+      "level": 1,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "A steady rain begins during a daytime drive. Which lights should you use?",
+      "choices": [
+        "Parking lights only.",
+        "Hazard lights as a substitute for headlights.",
+        "Low-beam headlights.",
+        "High beams for the whole trip."
+      ],
+      "correctIndex": 2,
+      "answer": "Low-beam headlights.",
+      "fullExplanation": "Use low-beam headlights in rain, not just parking lights. They help others see your car and help you see without unnecessarily increasing glare.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Following distance and challenging conditions",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+        "note": "Daylight does not guarantee visibility. Spray and gray skies can hide both approaching and departing vehicles. Check that your lighting is actually on."
+      }
+    },
+    {
+      "id": "dmv-ca-study-014",
+      "level": 2,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "On a dry road with good visibility, how can you check the DMV’s usual three-second following rule?",
+      "choices": [
+        "Count from a fixed marker when the vehicle ahead passes it; reach it at least three seconds later.",
+        "Stay one car length behind regardless of speed.",
+        "Count from when you turn your signal on.",
+        "Use three seconds only while the vehicle ahead is braking."
+      ],
+      "correctIndex": 0,
+      "answer": "Count from a fixed marker when the vehicle ahead passes it; reach it at least three seconds later.",
+      "fullExplanation": "Use a fixed point such as a sign. Start counting when the vehicle ahead passes it. If you reach it before three seconds, increase the gap.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Following distance and challenging conditions",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+        "note": "Measuring time automatically changes the number of feet as speed changes. Allow a larger time gap when visibility or traction deteriorates."
+      }
+    },
+    {
+      "id": "dmv-ca-study-015",
+      "level": 3,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "You must briefly drive through fog and can still see enough to proceed safely. Which combination gives you the best margin?",
+      "choices": [
+        "Keep your usual speed and switch to high beams.",
+        "Slow down, use low beams and leave more room ahead.",
+        "Use only parking lights and follow another car closely.",
+        "Pass slower cars so you can see more road."
+      ],
+      "correctIndex": 1,
+      "answer": "Slow down, use low beams and leave more room ahead.",
+      "fullExplanation": "Low beams reduce reflected glare. Slowing and increasing the gap give you room to stop within the visible roadway.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Following distance and challenging conditions",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+        "note": "If you cannot see enough roadway ahead to stop safely, continuing at normal speed is not the answer. Consider postponing travel or pulling safely off the road."
+      }
+    },
+    {
+      "id": "dmv-ca-study-016",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": false,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "The posted limit is 45 mph. Ahead, glare and a wet curve substantially limit what you can see. What does California’s Basic Speed Law require?",
+      "choices": [
+        "Travel at 45 mph if everyone behind you does.",
+        "Hold exactly 45 until a lower number is posted.",
+        "Maintain 45 and count on anti-lock brakes.",
+        "Drive no faster than is safe for the actual conditions."
+      ],
+      "correctIndex": 3,
+      "answer": "Drive no faster than is safe for the actual conditions.",
+      "fullExplanation": "The posted number is not a promise that speed is safe in all conditions. Slower travel may be required when visibility, traction or traffic changes.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Safe speeds and the Basic Speed Law",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/",
+        "note": "Assess whether you can stop before a hazard you can see and whether your tires have enough grip. The posted limit still applies even when conditions improve."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-001",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "A power failure leaves an intersection’s signals completely dark. There is no officer directing traffic. What should you do?",
+      "choices": [
+        "Treat the intersection as a stop for all approaches.",
+        "Treat the dark lights as flashing yellow.",
+        "Continue if you are on the wider street.",
+        "Wait for a green light even if everyone can proceed safely."
+      ],
+      "correctIndex": 0,
+      "answer": "Treat the intersection as a stop for all approaches.",
+      "fullExplanation": "At a nonworking signal, stop as if every approach has a stop sign. Then proceed cautiously in turn when it is safe.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "An outage is different from a visible flashing-yellow signal. Check all approaches because some drivers may not realize a signal is out."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-002",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "signals",
+      "examTags": {
+        "DMV_CA": "signals"
+      },
+      "front": "A flashing yellow left arrow appears. Two vehicles are approaching from the opposite direction. What does the arrow permit?",
+      "choices": [
+        "A protected left turn before the oncoming vehicles.",
+        "A left turn only after yielding to conflicting traffic and people crossing.",
+        "No left turn under any circumstances.",
+        "An immediate left turn if you have already signaled."
+      ],
+      "correctIndex": 1,
+      "answer": "A left turn only after yielding to conflicting traffic and people crossing.",
+      "fullExplanation": "A flashing yellow left arrow allows an unprotected left turn. Wait for a safe gap and yield to oncoming traffic and people with the right-of-way.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "A green arrow indicates a protected movement; a flashing yellow arrow does not. Never use the mere presence of an arrow as proof you have priority."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-003",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "You are about to enter a single-lane roundabout. A car in the circle will pass directly in front of your entry. What should you do?",
+      "choices": [
+        "Enter immediately because traffic coming from your left must yield.",
+        "Stop in the circular lane so that car can get around you.",
+        "Yield at the entrance until that car passes and there is a safe gap.",
+        "Enter to its left, then change back into the roundabout lane."
+      ],
+      "correctIndex": 2,
+      "answer": "Yield at the entrance until that car passes and there is a safe gap.",
+      "fullExplanation": "Give way to vehicles already circulating. Slow on approach, then enter when the available gap is safe.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Traffic signals and right-of-way",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/",
+        "note": "Traffic inside a typical U.S. roundabout goes counterclockwise. Choose the appropriate lane before entering a multilane roundabout and follow posted signs."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-004",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "rightofway",
+      "examTags": {
+        "DMV_CA": "rightofway"
+      },
+      "front": "You are turning left across opposing traffic. An oncoming car has its right signal on but has not slowed or begun its turn. What is the safest choice?",
+      "choices": [
+        "Start the left turn because its signal transfers the right-of-way to you.",
+        "Pull halfway across the opposing lane to make your intent clear.",
+        "Turn left if you can signal first.",
+        "Wait until its path is clear; do not rely on its signal alone."
+      ],
+      "correctIndex": 3,
+      "answer": "Wait until its path is clear; do not rely on its signal alone.",
+      "fullExplanation": "A signal is only a clue. The oncoming driver may have left it on by mistake or plan to turn farther down the road. Wait to see their movement and yield until your turn is safe.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "The same reasoning applies at a driveway: verify actual speed and direction rather than assuming another driver will act as indicated."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-005",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "You are behind a slow car. The middle lane of the two-way street has broken lines on the inside and solid lines on the outside. Is this a passing lane?",
+      "choices": [
+        "No. It is a shared center lane for preparing a permitted left turn or U-turn.",
+        "Yes, if you stay in it for less than 200 feet.",
+        "Yes, if no one else is using it.",
+        "Yes, but only to pass one car."
+      ],
+      "correctIndex": 0,
+      "answer": "No. It is a shared center lane for preparing a permitted left turn or U-turn.",
+      "fullExplanation": "This marking identifies a center left-turn lane. It is not a normal travel or passing lane.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Vehicles from either direction can enter it to turn, so scan for someone approaching head-on even when the lane looked empty from farther away."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-006",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "lanes",
+      "examTags": {
+        "DMV_CA": "lanes"
+      },
+      "front": "You realize you are about to miss your freeway exit. Reaching it now would require a sudden move across a solid line and another lane. What should you do?",
+      "choices": [
+        "Brake to a stop and reverse toward the exit.",
+        "Continue to a later exit and reroute safely.",
+        "Move across both lanes as soon as you signal.",
+        "Drive on the shoulder to reach the exit ramp."
+      ],
+      "correctIndex": 1,
+      "answer": "Continue to a later exit and reroute safely.",
+      "fullExplanation": "Do not cross solid lines or make an abrupt, unsafe lane change to catch an exit. Keep traveling safely and use a later exit.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Lane markings, changes, and turns",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
+        "note": "Planning your lane early leaves time to signal and change one lane at a time. Missing an exit is inconvenient; an unexpected move puts several drivers at risk."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-007",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "A car is following you too closely. You have space in front, and a lane to your right will soon become available. What should you do?",
+      "choices": [
+        "Brake sharply to get the driver to back off.",
+        "Speed up until the other driver drops back.",
+        "Keep a steady course, allow extra room ahead, and move right when safe so they can pass.",
+        "Keep changing lanes every time the driver gets closer."
+      ],
+      "correctIndex": 2,
+      "answer": "Keep a steady course, allow extra room ahead, and move right when safe so they can pass.",
+      "fullExplanation": "Avoid a sudden reaction. More space ahead lets you slow gradually if needed. When the right lane is clear, move over safely and let the tailgater pass.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Following distance and challenging conditions",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+        "note": "You cannot directly create room behind your car, but you can preserve the room in front that helps prevent hard braking."
+      }
+    },
+    {
+      "id": "dmv-ca-mock-008",
+      "level": 4,
+      "format": "multiple-choice",
+      "mockOnly": true,
+      "module": "safety",
+      "examTags": {
+        "DMV_CA": "safety"
+      },
+      "front": "A patrol vehicle ahead switches on its emergency lights and begins weaving slowly across the freeway lanes to slow traffic. How should you respond?",
+      "choices": [
+        "Pass in the first lane it leaves open.",
+        "Follow as closely as possible to avoid a gap.",
+        "Speed up before it comes back across your lane.",
+        "Warn drivers behind with flashers, gradually match the officer’s speed, and do not pass."
+      ],
+      "correctIndex": 3,
+      "answer": "Warn drivers behind with flashers, gradually match the officer’s speed, and do not pass.",
+      "fullExplanation": "This is a traffic break. The officer is controlling traffic while a hazard is handled. Slow smoothly, keep a safe gap and stay behind until the break ends.",
+      "learnMore": {
+        "sourceTitle": "California DMV Driver’s Handbook · Following distance and challenging conditions",
+        "sourceUrl": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+        "note": "A traffic break looks different from an emergency vehicle trying to pass you from behind. Here the officer is already ahead and deliberately slowing the traffic flow."
+      }
+    }
+  ]
+}

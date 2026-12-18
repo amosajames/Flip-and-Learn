@@ -1,0 +1,1042 @@
+{
+  "key": "CA",
+  "blueprint": {
+    "issuer": "California Department of Real Estate",
+    "outline": "https://dre.ca.gov/Examinees/SalesExamContent.html",
+    "domains": {
+      "ownership": [
+        "Ownership & land use",
+        15
+      ],
+      "agency": [
+        "Agency & fiduciary duties",
+        17
+      ],
+      "valuation": [
+        "Valuation & analysis",
+        14
+      ],
+      "financing": [
+        "Financing",
+        9
+      ],
+      "transfer": [
+        "Transfer",
+        8
+      ],
+      "practice": [
+        "Practice & disclosures",
+        25
+      ],
+      "contracts": [
+        "Contracts",
+        12
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "ca-001",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "What is an easement?",
+      "answer": "A limited right to use someone else’s land.",
+      "fullExplanation": "The easement holder may use the land within its scope without owning it.",
+      "learnMore": {
+        "note": "Compare a driveway access easement with ownership of the driveway.",
+        "sourceTitle": "California DRE Reference Book · Chapter 04",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref04.pdf"
+      }
+    },
+    {
+      "id": "ca-002",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "What does tenancy in common mean?",
+      "answer": "People own undivided shares in the same property.",
+      "fullExplanation": "An undivided share does not ordinarily allocate a particular room or physical parcel.",
+      "learnMore": {
+        "note": "Shares can be unequal. Compare joint tenancy’s survivorship feature.",
+        "sourceTitle": "California DRE Reference Book · Chapter 05",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref05.pdf"
+      }
+    },
+    {
+      "id": "ca-003",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "A seller reserves utility access by easement. Does the buyer take the land free of that interest?",
+      "answer": "No.",
+      "fullExplanation": "The buyer can own the land while the easement holder retains a defined use right.",
+      "learnMore": {
+        "note": "Read the recorded terms for location and scope.",
+        "sourceTitle": "California DRE Reference Book · Chapter 04",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref04.pdf"
+      }
+    },
+    {
+      "id": "ca-004",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "A project meets the city setback but violates an enforceable private setback. Is city compliance enough?",
+      "answer": "No.",
+      "fullExplanation": "Public and private restrictions are separate.",
+      "learnMore": {
+        "note": "A permit does not itself extinguish private restrictions.",
+        "sourceTitle": "California DRE Reference Book · Chapter 18",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref18.pdf"
+      }
+    },
+    {
+      "id": "ca-005",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "Who is the principal in an agency relationship?",
+      "answer": "The person the agent represents.",
+      "fullExplanation": "The agent works on the principal’s behalf within the scope of the relationship.",
+      "learnMore": {
+        "note": "The person paying compensation is not necessarily the principal.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      }
+    },
+    {
+      "id": "ca-006",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "What is a fiduciary duty?",
+      "answer": "A duty to act for the client’s interests within the law.",
+      "fullExplanation": "Examples include loyalty, care, disclosure and accounting.",
+      "learnMore": {
+        "note": "Loyalty does not authorize misleading another party.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      }
+    },
+    {
+      "id": "ca-007",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "Can a buyer’s agent reveal a confidential ceiling price just to move negotiations along?",
+      "answer": "No, not without authority.",
+      "fullExplanation": "The disclosure could undermine the client’s bargaining position.",
+      "learnMore": {
+        "note": "Distinguish confidential bargaining facts from required property disclosures.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      }
+    },
+    {
+      "id": "ca-008",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "Does properly disclosed dual agency remove confidentiality duties?",
+      "answer": "No.",
+      "fullExplanation": "Disclosure of the relationship does not grant permission to reveal protected bargaining positions.",
+      "learnMore": {
+        "note": "Distinguish consent to dual representation from consent to a particular disclosure.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      }
+    },
+    {
+      "id": "ca-009",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "What is an appraisal?",
+      "answer": "An opinion of value for a particular purpose and date.",
+      "fullExplanation": "Market conditions and the intended use affect how an opinion is interpreted.",
+      "learnMore": {
+        "note": "An opinion is not a guarantee of a sale price.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      }
+    },
+    {
+      "id": "ca-010",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "What does the sales comparison approach use?",
+      "answer": "Comparable sales adjusted for material differences.",
+      "fullExplanation": "Adjustments help estimate what similar features contribute to the subject’s value.",
+      "learnMore": {
+        "note": "Consider condition, location and sale date.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      }
+    },
+    {
+      "id": "ca-011",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "A comparable has a garage the subject lacks. Which sale price is adjusted downward, all else equal?",
+      "answer": "The comparable’s sale price.",
+      "fullExplanation": "Adjust the comparable to the subject, not the subject to the comparable.",
+      "learnMore": {
+        "note": "If a comparable is superior, the relevant adjustment is downward.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      }
+    },
+    {
+      "id": "ca-012",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "A property has annual NOI of $48,000 and a 6% cap rate. What is its direct capitalization value?",
+      "answer": "$800,000.",
+      "fullExplanation": "Divide $48,000 by 0.06.",
+      "learnMore": {
+        "note": "Cap rate equals NOI divided by value.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      }
+    },
+    {
+      "id": "ca-013",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "What does loan-to-value compare?",
+      "answer": "The loan amount and the relevant property value.",
+      "fullExplanation": "It expresses loan size as a percentage of value.",
+      "learnMore": {
+        "note": "Use the stated valuation basis for a practice problem.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      }
+    },
+    {
+      "id": "ca-014",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "What does a deed of trust generally secure?",
+      "answer": "An obligation such as a promissory note.",
+      "fullExplanation": "A note is a promise to pay; the deed of trust is security.",
+      "learnMore": {
+        "note": "The borrower, trustee and beneficiary have distinct roles.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      }
+    },
+    {
+      "id": "ca-015",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "What is LTV on a $360,000 loan against a $450,000 property value?",
+      "answer": "80%.",
+      "fullExplanation": "Divide $360,000 by $450,000.",
+      "learnMore": {
+        "note": "In this simple example, the complementary percentage is equity.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      }
+    },
+    {
+      "id": "ca-016",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "How much do 1.5 points cost on a $300,000 loan?",
+      "answer": "$4,500.",
+      "fullExplanation": "Multiply the loan amount by 0.015.",
+      "learnMore": {
+        "note": "A point is 1% of the loan amount, not the purchase price.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      }
+    },
+    {
+      "id": "ca-017",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "What is a deed ordinarily used for?",
+      "answer": "To convey an interest in real property.",
+      "fullExplanation": "A deed is a transfer instrument, not simply a promise to transfer later.",
+      "learnMore": {
+        "note": "A deed of trust serves a different purpose.",
+        "sourceTitle": "California DRE Reference Book · Chapter 07",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref07.pdf"
+      }
+    },
+    {
+      "id": "ca-018",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "What is an escrow holder’s basic role?",
+      "answer": "To follow the parties’ escrow instructions as a neutral holder.",
+      "fullExplanation": "It handles specified documents, funds and procedural steps under those instructions.",
+      "learnMore": {
+        "note": "Escrow does not replace a buyer’s inspection.",
+        "sourceTitle": "California DRE Reference Book · Chapter 08",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref08.pdf"
+      }
+    },
+    {
+      "id": "ca-019",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "Is recording a deed the same as delivering it?",
+      "answer": "No.",
+      "fullExplanation": "Delivery with intent relates to effect between parties. Recording gives public notice and can affect priority.",
+      "learnMore": {
+        "note": "Check whether the fact pattern concerns the grantor’s intent or rights of a third party.",
+        "sourceTitle": "California DRE Reference Book · Chapter 07",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref07.pdf"
+      }
+    },
+    {
+      "id": "ca-020",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "A preliminary title report lists a recorded easement. Does that promise coverage for losses from the easement?",
+      "answer": "No.",
+      "fullExplanation": "Examine the policy’s coverage and exceptions. The preliminary report is not the issued policy.",
+      "learnMore": {
+        "note": "A listed exception should be evaluated separately.",
+        "sourceTitle": "California DRE Reference Book · Chapter 05",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref05.pdf"
+      }
+    },
+    {
+      "id": "ca-021",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "What are brokerage trust funds?",
+      "answer": "Money or things of value held for another person.",
+      "fullExplanation": "The broker safeguards and accounts for assets that do not belong to the brokerage.",
+      "learnMore": {
+        "note": "A buyer’s deposit is generally not earned revenue.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      }
+    },
+    {
+      "id": "ca-022",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "What is a transfer disclosure statement for?",
+      "answer": "Disclosing condition information in covered transactions.",
+      "fullExplanation": "The form communicates required disclosures within its scope and exemptions.",
+      "learnMore": {
+        "note": "A disclosure is not a guarantee or an inspection.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      }
+    },
+    {
+      "id": "ca-023",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "A seller asks you to conceal recurring basement flooding. What should you do?",
+      "answer": "Do not conceal it; address it through the applicable disclosure process.",
+      "fullExplanation": "Known material facts cannot simply be suppressed at the seller’s request.",
+      "learnMore": {
+        "note": "Distinguish what was reported from assumptions about its cause.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      }
+    },
+    {
+      "id": "ca-024",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "Can a brokerage deposit trust money into the operating account for convenience?",
+      "answer": "No.",
+      "fullExplanation": "Commingling obscures ownership and creates accounting risks.",
+      "learnMore": {
+        "note": "Track funds attributable to each beneficiary.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      }
+    },
+    {
+      "id": "ca-025",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "An agent sees a ceiling stain. Should they say the roof has failed?",
+      "answer": "Disclose the observed stain without asserting an unverified cause.",
+      "fullExplanation": "The visible fact and its cause are different claims.",
+      "learnMore": {
+        "note": "An independent inspection may establish cause and extent.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      }
+    },
+    {
+      "id": "ca-026",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "The trust ledger still differs from the bank balance after timing items. What should the broker do?",
+      "answer": "Investigate and document the cause, then correct supported errors.",
+      "fullExplanation": "A traceable correction protects individual balances.",
+      "learnMore": {
+        "note": "An unresolved shortage is not a normal timing difference.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      }
+    },
+    {
+      "id": "ca-027",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "What is consideration?",
+      "answer": "Something of legal value exchanged for a promise or performance.",
+      "fullExplanation": "Consideration does not have to be cash.",
+      "learnMore": {
+        "note": "Compare a promise to pay with the promise to convey.",
+        "sourceTitle": "California DRE Reference Book · Chapter 06",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref06.pdf"
+      }
+    },
+    {
+      "id": "ca-028",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "What is a bilateral contract?",
+      "answer": "An exchange of promises.",
+      "fullExplanation": "Each side commits to perform.",
+      "learnMore": {
+        "note": "A unilateral offer generally seeks an act, not a promise in return.",
+        "sourceTitle": "California DRE Reference Book · Chapter 06",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref06.pdf"
+      }
+    },
+    {
+      "id": "ca-029",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "A seller responds to an offer with a different price. What is that response ordinarily?",
+      "answer": "A counteroffer.",
+      "fullExplanation": "A changed term proposes a different bargain.",
+      "learnMore": {
+        "note": "A request for clarification does not necessarily change terms.",
+        "sourceTitle": "California DRE Reference Book · Chapter 06",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref06.pdf"
+      }
+    },
+    {
+      "id": "ca-030",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "What is the usual effect of the statute of frauds on an ordinary agreement to sell California land?",
+      "answer": "A sufficient signed writing is generally needed to enforce it against the party to be charged.",
+      "fullExplanation": "A land sale falls within the writing rule, subject to recognized exceptions.",
+      "learnMore": {
+        "note": "Separate formation and enforceability in exam analysis.",
+        "sourceTitle": "California DRE Reference Book · Chapter 06",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref06.pdf"
+      }
+    },
+    {
+      "id": "ca-031",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "A recorded pedestrian access easement holder now wants to park vehicles there. What controls the permitted use?",
+      "answer": "The scope and terms of the easement.",
+      "fullExplanation": "A defined use right does not give unlimited possession.",
+      "learnMore": {
+        "note": "Review recorded language and any lawful changes.",
+        "sourceTitle": "California DRE Reference Book · Chapter 04",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref04.pdf"
+      },
+      "choices": [
+        "Who lived there longer.",
+        "The neighboring property’s tax bill.",
+        "The neighbor’s acquisition price.",
+        "The scope and terms of the easement."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "ca-032",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "A seller asks their agent to suppress a known material condition. How should the agent respond?",
+      "answer": "Follow applicable disclosure duties and do not conceal it.",
+      "fullExplanation": "Loyalty to a client does not authorize concealment.",
+      "learnMore": {
+        "note": "Document known facts and seek guidance from the supervising broker if needed.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      },
+      "choices": [
+        "Follow the instruction without exception.",
+        "Disclose only after closing.",
+        "Follow applicable disclosure duties and do not conceal it.",
+        "Give an unverified assurance if the seller consents."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "ca-033",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "Which method usually gives the best direct market evidence for a typical home with many comparable sales?",
+      "answer": "Sales comparison.",
+      "fullExplanation": "Closed sales provide relevant market evidence.",
+      "learnMore": {
+        "note": "Weigh comparables by similarity and reliability.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      },
+      "choices": [
+        "Capitalizing the owner’s income.",
+        "Sales comparison.",
+        "Adding loan balance and repairs.",
+        "Using listing prices alone."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ca-034",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "For a fully amortizing fixed-rate loan with equal scheduled principal-and-interest payments, what generally happens?",
+      "answer": "The interest share decreases and principal share increases.",
+      "fullExplanation": "Interest is computed on a declining balance.",
+      "learnMore": {
+        "note": "Escrowed taxes and insurance can change separately.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      },
+      "choices": [
+        "The interest share decreases and principal share increases.",
+        "The interest share rises as the balance falls.",
+        "No principal is paid until maturity.",
+        "The rate increases each month."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ca-035",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "An owner signs a deed but keeps it with no intent that it take effect. What is the key issue?",
+      "answer": "Lack of effective delivery.",
+      "fullExplanation": "Signing and delivery with intent are distinct.",
+      "learnMore": {
+        "note": "Recording is another separate step.",
+        "sourceTitle": "California DRE Reference Book · Chapter 07",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref07.pdf"
+      },
+      "choices": [
+        "Faulty loan application.",
+        "Automatic transfer of possession.",
+        "No issue because signing is enough.",
+        "Lack of effective delivery."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "ca-036",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "A salesperson is unsure how to handle a client’s check. What is the best first response?",
+      "answer": "Promptly follow the broker’s approved trust-fund process and applicable instructions.",
+      "fullExplanation": "Timely accounting and proper disposition matter.",
+      "learnMore": {
+        "note": "Records may be required even if escrow holds the funds.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      },
+      "choices": [
+        "Leave it at home until asked.",
+        "Deposit it in a personal account.",
+        "Promptly follow the broker’s approved trust-fund process and applicable instructions.",
+        "Alter the payee."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "ca-037",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "The buyer texts only their own agent about canceling under a contingency. What should the agent verify first?",
+      "answer": "The required method, recipient and deadline for notice.",
+      "fullExplanation": "A note to one’s own agent alone may not satisfy the notice provision.",
+      "learnMore": {
+        "note": "Calendar contingency dates and verify authorized delivery.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      },
+      "choices": [
+        "The latest advertised rate.",
+        "The required method, recipient and deadline for notice.",
+        "The amount of commission.",
+        "Whether the seller is flexible."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ca-038",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "ownership"
+      },
+      "module": "Ownership & land use",
+      "front": "A tenant in common dies. What happens to that person’s share solely by reason of the form of ownership?",
+      "answer": "It passes according to applicable succession arrangements, not automatically to the co-owner.",
+      "fullExplanation": "Tenancy in common does not itself provide survivorship.",
+      "learnMore": {
+        "note": "A trust or other arrangement can determine transfer at death.",
+        "sourceTitle": "California DRE Reference Book · Chapter 05",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref05.pdf"
+      },
+      "choices": [
+        "It passes according to applicable succession arrangements, not automatically to the co-owner.",
+        "It passes automatically to the surviving co-owner.",
+        "It automatically reverts to the government.",
+        "It becomes a leasehold."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-039",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "A buyer asks the seller’s agent for the lowest price the seller privately said they would accept. What should the agent do?",
+      "answer": "Keep it confidential unless disclosure is authorized or otherwise required.",
+      "fullExplanation": "A bargaining position is not a property defect.",
+      "learnMore": {
+        "note": "Separate confidential instructions from mandatory disclosures.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      },
+      "choices": [
+        "Provide the price as a matter of fairness.",
+        "Disclose it as if it were a physical defect.",
+        "Send the price to every buyer.",
+        "Keep it confidential unless disclosure is authorized or otherwise required."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-040",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "agency"
+      },
+      "module": "Agency & fiduciary duties",
+      "front": "A broker will represent both buyer and seller in a covered transaction. What is required?",
+      "answer": "Disclose dual agency and obtain consent as required.",
+      "fullExplanation": "The representation must be disclosed and consented to as applicable.",
+      "learnMore": {
+        "note": "Check current Civil Code agency rules for forms and timing.",
+        "sourceTitle": "California DRE Reference Book · Chapter 10",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref10.pdf"
+      },
+      "choices": [
+        "Disclose it only to whoever pays commission.",
+        "Disclose it after closing.",
+        "Disclose dual agency and obtain consent as required.",
+        "Assume both parties know."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-041",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "A comparable sold for $700,000 with a $20,000 superior garage and a $10,000 inferior kitchen. What is the adjusted indication?",
+      "answer": "$690,000.",
+      "fullExplanation": "Subtract $20,000 and add $10,000.",
+      "learnMore": {
+        "note": "Adjust comparables before weighing their reliability.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      },
+      "choices": [
+        "$670,000.",
+        "$690,000.",
+        "$710,000.",
+        "$730,000."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-042",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "valuation"
+      },
+      "module": "Valuation & analysis",
+      "front": "A $900,000 property produces $72,000 of annual NOI. What is its cap rate?",
+      "answer": "8%.",
+      "fullExplanation": "Divide NOI by value.",
+      "learnMore": {
+        "note": "Do not substitute gross rent for NOI.",
+        "sourceTitle": "California DRE Reference Book · Chapter 15",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref15.pdf"
+      },
+      "choices": [
+        "8%.",
+        "12.5%.",
+        "6.5%.",
+        "9%."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-043",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "financing"
+      },
+      "module": "Financing",
+      "front": "The price is $625,000 and the loan is 80% of the price. What is principal?",
+      "answer": "$500,000.",
+      "fullExplanation": "Multiply the price by 0.80.",
+      "learnMore": {
+        "note": "The remaining $125,000 is before any transaction costs.",
+        "sourceTitle": "California DRE Reference Book · Chapter 12",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref12.pdf"
+      },
+      "choices": [
+        "$125,000.",
+        "$562,500.",
+        "$781,250.",
+        "$500,000."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-044",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "transfer"
+      },
+      "module": "Transfer",
+      "front": "Escrow receives conflicting demands about a deposit. What should control release?",
+      "answer": "Applicable instructions, law and valid further authority.",
+      "fullExplanation": "Escrow does not simply pick a winner.",
+      "learnMore": {
+        "note": "A dispute may require valid further instructions or formal resolution.",
+        "sourceTitle": "California DRE Reference Book · Chapter 08",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref08.pdf"
+      },
+      "choices": [
+        "The first message received.",
+        "The listing agent’s preference.",
+        "Applicable instructions, law and valid further authority.",
+        "An arbitrary equal split."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-045",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "A deposit payable to an escrow holder arrives at a brokerage. What is the correct principle?",
+      "answer": "Follow applicable delivery instructions and trust-fund procedures.",
+      "fullExplanation": "Handling obligations apply even if a third party ultimately holds the deposit.",
+      "learnMore": {
+        "note": "Follow the supervising broker’s lawful procedures.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      },
+      "choices": [
+        "Deposit it in the operating account.",
+        "Follow applicable delivery instructions and trust-fund procedures.",
+        "Record it as earned commission.",
+        "Hold it indefinitely without a record."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-046",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "Does a seller disclosure eliminate the value of an inspection?",
+      "answer": "No; the two address different questions.",
+      "fullExplanation": "A disclosure conveys known information while inspection evaluates condition.",
+      "learnMore": {
+        "note": "Either may surface information the other does not.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      },
+      "choices": [
+        "No; the two address different questions.",
+        "Yes, it proves there are no defects.",
+        "Yes, if no boxes were checked.",
+        "No, because disclosure is worthless."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-047",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "A buyer wants an agent to guarantee a finished addition was permitted. The record is unverified. What should the agent do?",
+      "answer": "Avoid the guarantee and direct the buyer to the appropriate records.",
+      "fullExplanation": "Appearance and assessor records do not necessarily prove permit approval.",
+      "learnMore": {
+        "note": "Clarify what is verified and where to inquire.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      },
+      "choices": [
+        "Guarantee it because it looks finished.",
+        "Assume the assessor’s square footage proves it.",
+        "Ignore it unless the lender asks.",
+        "Avoid the guarantee and direct the buyer to the appropriate records."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-048",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "practice"
+      },
+      "module": "Practice & disclosures",
+      "front": "A broker can see the total trust balance but not each beneficiary’s balance. What is missing?",
+      "answer": "Individual beneficial-interest records.",
+      "fullExplanation": "The total does not establish who owns each portion.",
+      "learnMore": {
+        "note": "Independent tracking helps identify shortages.",
+        "sourceTitle": "California DRE Reference Book · Chapter 21",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref21.pdf"
+      },
+      "choices": [
+        "A commission schedule.",
+        "An appraisal grid.",
+        "Individual beneficial-interest records.",
+        "A new escrow agent."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-049",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "An offer requires acceptance to be communicated by 5 p.m., but it is first communicated at 6 p.m. without extension. What is the best conclusion?",
+      "answer": "Do not assume timely acceptance; determine whether a valid further agreement is reached.",
+      "fullExplanation": "Specified timing and communication conditions matter.",
+      "learnMore": {
+        "note": "Check the agreement for its acceptance and delivery terms.",
+        "sourceTitle": "California DRE Reference Book · Chapter 06",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref06.pdf"
+      },
+      "choices": [
+        "The earlier signature always binds.",
+        "Do not assume timely acceptance; determine whether a valid further agreement is reached.",
+        "Any time on the same day qualifies.",
+        "The deposit cures the missed deadline."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "ca-050",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CA": "contracts"
+      },
+      "module": "Contracts",
+      "front": "A loan is denied and an effective financing contingency’s cancellation conditions are met. What does it generally allow?",
+      "answer": "Cancellation under the agreed terms.",
+      "fullExplanation": "A contingency can protect a party if its conditions and procedures are satisfied.",
+      "learnMore": {
+        "note": "Distinguish the condition from the notice mechanism.",
+        "sourceTitle": "California DRE Reference Book · Chapter 20",
+        "sourceUrl": "https://dre.ca.gov/files/pdf/refbook/ref20.pdf"
+      },
+      "choices": [
+        "Cancellation under the agreed terms.",
+        "Automatic transfer of title.",
+        "A unilateral commission change.",
+        "Automatic approval of a substitute loan."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    }
+  ]
+}

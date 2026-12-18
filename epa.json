@@ -1,0 +1,755 @@
+{
+  "key": "EPA",
+  "blueprint": {
+    "issuer": "U.S. Environmental Protection Agency",
+    "outline": "https://www.epa.gov/section608/section-608-technician-certification",
+    "domains": {
+      "core": [
+        "Core concepts"
+      ],
+      "type1": [
+        "Type I: Small appliances"
+      ],
+      "type2": [
+        "Type II: High- and very-high-pressure appliances"
+      ],
+      "type3": [
+        "Type III: Low-pressure appliances"
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "wave-epa-001",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Which federal program certifies technicians for covered stationary refrigeration work?",
+      "answer": "EPA Section 608 technician certification.",
+      "fullExplanation": "Technicians pass an EPA-approved test for the applicable certification.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Do not confuse this with motor vehicle air conditioning under Section 609."
+      }
+    },
+    {
+      "id": "wave-epa-002",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "What does refrigerant recovery mean?",
+      "answer": "Removing refrigerant from equipment and storing it externally without necessarily processing it.",
+      "fullExplanation": "Recovery is containment, not purification.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Distinguish recovery, recycling and reclamation."
+      }
+    },
+    {
+      "id": "wave-epa-003",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Does recycling refrigerant establish that it has been reclaimed?",
+      "answer": "No.",
+      "fullExplanation": "Reclamation requires processing to specified purity and verifying it.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "A label does not establish tested purity."
+      }
+    },
+    {
+      "id": "wave-epa-004",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "May a technician intentionally vent a covered refrigerant just to save time?",
+      "answer": "No.",
+      "fullExplanation": "Convenience is not an exception to the venting prohibition.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.154 · Prohibitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.154",
+        "note": "Look up the actual exception and its conditions."
+      }
+    },
+    {
+      "id": "wave-epa-005",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Can a new employee do covered work alone because their employer has a certified technician on staff?",
+      "answer": "No, not on that basis alone.",
+      "fullExplanation": "An apprentice exemption requires close and continual supervision by an appropriately certified technician.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Working at the same employer is not equivalent to supervision."
+      }
+    },
+    {
+      "id": "wave-epa-006",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Does a non-proctored core exam qualify someone for Universal certification?",
+      "answer": "No.",
+      "fullExplanation": "Universal requires the core exam to be proctored.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Check how an approved program administers each component."
+      }
+    },
+    {
+      "id": "wave-epa-007",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "What Section 608 certification covers small appliances?",
+      "answer": "Type I.",
+      "fullExplanation": "EPA separates certification by equipment category.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Universal covers the Type I scope as well."
+      }
+    },
+    {
+      "id": "wave-epa-008",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "What factory and charge features help define a small appliance?",
+      "answer": "It is fully manufactured, charged and hermetically sealed at the factory with five pounds or less of refrigerant.",
+      "fullExplanation": "Small appliance is a regulatory category, not just physical size.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Check whether the product is included in the definition."
+      }
+    },
+    {
+      "id": "wave-epa-009",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "Why is cabinet size alone insufficient to classify a small appliance?",
+      "answer": "The regulation also addresses the product, factory manufacture, charging and sealing and refrigerant amount.",
+      "fullExplanation": "A compact unit is not automatically in the Type I category.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Use reliable equipment documentation."
+      }
+    },
+    {
+      "id": "wave-epa-010",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "Does Type I alone cover a commercial high-pressure unit that is neither a small appliance nor an MVAC?",
+      "answer": "No.",
+      "fullExplanation": "The described equipment falls within Type II scope.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Universal combines Types I, II and III."
+      }
+    },
+    {
+      "id": "wave-epa-011",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "Is an otherwise qualifying factory-sealed appliance with exactly five pounds over the small-appliance limit?",
+      "answer": "No.",
+      "fullExplanation": "The limit includes five pounds.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "The other elements of the definition still matter."
+      }
+    },
+    {
+      "id": "wave-epa-012",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "Do factory-sealed appliances never require certified service?",
+      "answer": "No.",
+      "fullExplanation": "EPA has Type I for covered work on small appliances.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Do not confuse ordinary nonrefrigerant tasks with covered activities."
+      }
+    },
+    {
+      "id": "wave-epa-013",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "What does Type II cover?",
+      "answer": "Covered high- and very-high-pressure appliances, except small appliances and MVACs.",
+      "fullExplanation": "The pressure category and exclusions define the scope.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Universal includes Type II."
+      }
+    },
+    {
+      "id": "wave-epa-014",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "Do building size and cabinet size define the high-pressure appliance category?",
+      "answer": "No.",
+      "fullExplanation": "The applicable refrigerant pressure definition governs.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Use equipment documentation rather than appearance."
+      }
+    },
+    {
+      "id": "wave-epa-015",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "Does Type II automatically cover a car’s air conditioner?",
+      "answer": "No.",
+      "fullExplanation": "EPA excludes MVACs from Type II.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Covered vehicle air conditioning service falls under separate Section 609 requirements."
+      }
+    },
+    {
+      "id": "wave-epa-016",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "Which certification applies to covered work on a documented high-pressure commercial unit that is neither a small appliance nor MVAC?",
+      "answer": "Type II or Universal.",
+      "fullExplanation": "Type I is for small appliances and Type III is for low-pressure appliances.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Identify category before matching credential."
+      }
+    },
+    {
+      "id": "wave-epa-017",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "Does an appliance’s older installation date by itself remove technician certification requirements?",
+      "answer": "No.",
+      "fullExplanation": "The scope depends on covered activity and appliance category.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Do not infer a blanket age exemption."
+      }
+    },
+    {
+      "id": "wave-epa-018",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "Does the term substitute refrigerant automatically imply a venting exemption?",
+      "answer": "No.",
+      "fullExplanation": "Many substitute refrigerants are also covered; exceptions are specific.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.154 · Prohibitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.154",
+        "note": "Verify the refrigerant and end use."
+      }
+    },
+    {
+      "id": "wave-epa-019",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "What does Type III cover?",
+      "answer": "Covered low-pressure appliances.",
+      "fullExplanation": "Type III is an equipment category, not a higher rank than Type II.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Universal includes the low-pressure scope."
+      }
+    },
+    {
+      "id": "wave-epa-020",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "What determines a low-pressure appliance category?",
+      "answer": "The regulatory definition and refrigerant used.",
+      "fullExplanation": "Age and equipment size do not define regulatory pressure class.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Compare official definitions with equipment records."
+      }
+    },
+    {
+      "id": "wave-epa-021",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "Does Type II alone cover a documented low-pressure chiller?",
+      "answer": "No; Type III or Universal is needed.",
+      "fullExplanation": "Type II and III are different equipment scopes.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Check the work to determine whether certification is applicable."
+      }
+    },
+    {
+      "id": "wave-epa-022",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "Does Universal include Type III work?",
+      "answer": "Yes, within applicable certification scope.",
+      "fullExplanation": "Universal includes Types I, II and III.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Certification does not replace safety procedures or equipment-specific competence."
+      }
+    },
+    {
+      "id": "wave-epa-023",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "Does low-pressure classification create a blanket venting exemption?",
+      "answer": "No.",
+      "fullExplanation": "Certification type and venting prohibitions address different questions.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.154 · Prohibitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.154",
+        "note": "Check whether a specific regulatory exception applies."
+      }
+    },
+    {
+      "id": "wave-epa-024",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "Why resolve an unreadable refrigerant label before assuming Type III applies to a chiller?",
+      "answer": "The word chiller alone does not establish its pressure class.",
+      "fullExplanation": "Use reliable records and the current regulatory definition.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Different chillers can fall in different categories."
+      }
+    },
+    {
+      "id": "wave-epa-025",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Refrigerant is moved to an external container without processing. Is it reclaimed?",
+      "answer": "It is recovered; reclamation has not been established.",
+      "fullExplanation": "Containment fits recovery. Reclamation requires processing and verification.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Trace the stages independently."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Reclaimed because it was transferred.",
+        "It is recovered; reclamation has not been established.",
+        "Recycled because the container is sealed.",
+        "Virgin because it has a new label."
+      ]
+    },
+    {
+      "id": "wave-epa-026",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Someone passed Types I–III but took only a non-proctored core test. What is missing for Universal?",
+      "answer": "A proctored core exam.",
+      "fullExplanation": "The Universal core exam must be proctored.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "The testing method matters separately from the equipment sections."
+      },
+      "correctIndex": 0,
+      "choices": [
+        "A proctored core exam.",
+        "Only a business license.",
+        "A vehicle-only test.",
+        "Nothing."
+      ]
+    },
+    {
+      "id": "wave-epa-027",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "A countertop product was assembled and charged in the field with four pounds. Is charge alone sufficient for the small-appliance definition?",
+      "answer": "No. Check factory manufacture, charging and hermetic sealing as well.",
+      "fullExplanation": "Four pounds meets the quantity element alone.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Evaluate each element instead of treating one as dispositive."
+      },
+      "correctIndex": 3,
+      "choices": [
+        "Yes, anything under five pounds qualifies.",
+        "Yes, countertop products are exempt.",
+        "Yes, if the manufacturer gave instructions.",
+        "No. Check factory manufacture, charging and hermetic sealing as well."
+      ]
+    },
+    {
+      "id": "wave-epa-028",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "Covered work is assigned on an appliance confirmed to meet the EPA small-appliance definition. Which stand-alone type matches?",
+      "answer": "Type I.",
+      "fullExplanation": "EPA specifically assigns small appliances to Type I.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Separate certification scope from other applicable requirements."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Type II only.",
+        "Type III only.",
+        "Type I.",
+        "Section 609 only."
+      ]
+    },
+    {
+      "id": "wave-epa-029",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "A documented very-high-pressure appliance is neither a small appliance nor an MVAC. Which stand-alone type covers it?",
+      "answer": "Type II.",
+      "fullExplanation": "Type II includes high- and very-high-pressure equipment with the stated exclusions.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Universal is broader than a single type."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Type I.",
+        "Type II.",
+        "Type III.",
+        "Section 609 only."
+      ]
+    },
+    {
+      "id": "wave-epa-030",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "A coworker claims every substitute refrigerant may be vented. No exemption has been verified. What is correct?",
+      "answer": "Do not assume an exemption; many substitutes are covered.",
+      "fullExplanation": "Substitute status is not proof of exemption.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.154 · Prohibitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.154",
+        "note": "Check refrigerant and use before relying on an exception."
+      },
+      "correctIndex": 0,
+      "choices": [
+        "Do not assume an exemption; many substitutes are covered.",
+        "Every substitute is exempt.",
+        "Type II always permits venting.",
+        "Color determines exemptions."
+      ]
+    },
+    {
+      "id": "wave-epa-031",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "A Type I and a Type II technician are assigned covered work on a low-pressure appliance. Can their individual credentials combine to cover it?",
+      "answer": "No. Type III or Universal scope is needed.",
+      "fullExplanation": "Two separate people’s certifications do not create an additional certification type.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Match individuals and tasks to requirements and actual exemptions."
+      },
+      "correctIndex": 3,
+      "choices": [
+        "Together they gain Type III.",
+        "No certificate is needed for low pressure.",
+        "Section 609 is required instead.",
+        "No. Type III or Universal scope is needed."
+      ]
+    },
+    {
+      "id": "wave-epa-032",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "Two chillers use different refrigerants. What determines whether both are low-pressure appliances?",
+      "answer": "Equipment and refrigerant documentation matched to regulatory definitions.",
+      "fullExplanation": "Cabinet size and model family do not establish pressure class.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Use records for the specific equipment."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "The floor where each is installed.",
+        "The facility’s age.",
+        "Equipment and refrigerant documentation matched to regulatory definitions.",
+        "The enclosure footprint."
+      ]
+    },
+    {
+      "id": "wave-epa-033",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "core",
+      "examTags": {
+        "EPA": "core"
+      },
+      "front": "Refrigerant was cleaned for reuse without verification to the required purity standard. Which statement is best?",
+      "answer": "Cleaning alone does not establish reclamation.",
+      "fullExplanation": "Reclamation requires specified processing and testing.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Appearance cannot confirm purity."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Any cleaning proves reclamation.",
+        "Cleaning alone does not establish reclamation.",
+        "Any transfer makes it new.",
+        "Only unopened appliances contain refrigerant."
+      ]
+    },
+    {
+      "id": "wave-epa-034",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "type1",
+      "examTags": {
+        "EPA": "type1"
+      },
+      "front": "An otherwise qualifying factory product has a documented charge of 5.5 pounds. Does it meet the small-appliance charge limit?",
+      "answer": "No. The limit is five pounds or less.",
+      "fullExplanation": "The documented charge exceeds the definition’s limit.",
+      "learnMore": {
+        "sourceTitle": "40 CFR §82.152 · Definitions",
+        "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152",
+        "note": "Do not round down to change regulatory scope."
+      },
+      "correctIndex": 0,
+      "choices": [
+        "No. The limit is five pounds or less.",
+        "Yes, round down.",
+        "Yes, all refrigerators qualify.",
+        "Yes, the limit is six pounds."
+      ]
+    },
+    {
+      "id": "wave-epa-035",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "type2",
+      "examTags": {
+        "EPA": "type2"
+      },
+      "front": "A Type II technician is assigned a high-pressure supermarket unit and a verified small appliance. Is Type II alone enough?",
+      "answer": "No, the small appliance is not covered by Type II.",
+      "fullExplanation": "Type II scope specifically excludes small appliances.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Match each job to its category."
+      },
+      "correctIndex": 3,
+      "choices": [
+        "Yes, Type II includes Type I.",
+        "Yes, the customer is commercial.",
+        "No, neither is covered under Section 608.",
+        "No, the small appliance is not covered by Type II."
+      ]
+    },
+    {
+      "id": "wave-epa-036",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "type3",
+      "examTags": {
+        "EPA": "type3"
+      },
+      "front": "One documented low-pressure and one documented high-pressure appliance are neither small nor MVAC. Which single credential covers both?",
+      "answer": "Universal.",
+      "fullExplanation": "These equipment scopes call for Type III and Type II, both included in Universal.",
+      "learnMore": {
+        "sourceTitle": "U.S. EPA · Technician Certification Requirements",
+        "sourceUrl": "https://www.epa.gov/section608/section-608-technician-certification-requirements",
+        "note": "Distinguish a single type from combined certification."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Type I.",
+        "Type II only.",
+        "Universal.",
+        "Type III only."
+      ]
+    }
+  ]
+}

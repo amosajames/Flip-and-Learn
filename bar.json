@@ -1,0 +1,449 @@
+{
+  "key": "BAR",
+  "blueprint": {
+    "issuer": "State Bar of California",
+    "outline": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination",
+    "domains": {
+      "civil": [
+        "Civil procedure"
+      ],
+      "evidence": [
+        "Evidence"
+      ],
+      "torts": [
+        "Torts"
+      ],
+      "responsibility": [
+        "Professional responsibility"
+      ],
+      "community": [
+        "Community property"
+      ],
+      "contracts": [
+        "Contracts"
+      ],
+      "property": [
+        "Real property"
+      ],
+      "constitutional": [
+        "Constitutional law"
+      ],
+      "criminal": [
+        "Criminal law and procedure"
+      ],
+      "business": [
+        "Business associations"
+      ],
+      "trusts": [
+        "Trusts"
+      ],
+      "wills": [
+        "Wills and succession"
+      ],
+      "remedies": [
+        "Remedies"
+      ],
+      "performance": [
+        "Performance test skills"
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "bar-001",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "civil"
+      },
+      "module": "Civil procedure",
+      "front": "In federal procedure, what does Rule 12(b)(6) test?",
+      "answer": "Whether the complaint states a claim upon which relief can be granted.",
+      "fullExplanation": "It tests the sufficiency of the pleadings, not the ultimate truth of contested facts.",
+      "learnMore": {
+        "note": "Compare dismissal on the pleadings with Rule 56.",
+        "sourceTitle": "U.S. Courts · Federal Rules of Civil Procedure",
+        "sourceUrl": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure"
+      }
+    },
+    {
+      "id": "bar-002",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "evidence"
+      },
+      "module": "Evidence",
+      "front": "Under California law, what generally makes an out-of-court statement hearsay?",
+      "answer": "It is offered for the truth of what it asserts.",
+      "fullExplanation": "The same words may matter for a nontruth purpose, such as notice.",
+      "learnMore": {
+        "note": "Analyze the stated purpose before considering exceptions.",
+        "sourceTitle": "California Evidence Code §1200",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1200."
+      }
+    },
+    {
+      "id": "bar-003",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "torts"
+      },
+      "module": "Torts",
+      "front": "What are the basic elements of negligence?",
+      "answer": "Duty, breach, causation and harm.",
+      "fullExplanation": "Careless conduct alone does not establish liability for an injury.",
+      "learnMore": {
+        "note": "Review the basic elements and the separate causation instruction.",
+        "sourceTitle": "Judicial Council of California · CACI",
+        "sourceUrl": "https://courts.ca.gov/partners/california-civil-jury-instructions-caci"
+      }
+    },
+    {
+      "id": "bar-004",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "responsibility"
+      },
+      "module": "Professional responsibility",
+      "front": "Why must a California lawyer communicate significant developments?",
+      "answer": "So the client can make informed decisions about the representation.",
+      "fullExplanation": "Keeping a client informed is separate from executing the work competently.",
+      "learnMore": {
+        "note": "Review Rule 1.4 alongside the allocation of decisions in Rule 1.2.",
+        "sourceTitle": "State Bar of California · Rules of Professional Conduct",
+        "sourceUrl": "https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-1-lawyer-client-relationship"
+      }
+    },
+    {
+      "id": "bar-005",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "community"
+      },
+      "module": "Community property",
+      "front": "California spouses domiciled and living together buy furniture with current marital wages. What is the presumptive characterization?",
+      "answer": "Community property.",
+      "fullExplanation": "Absent applicable exceptions or agreements, property acquired during marriage while domiciled in California is generally presumed community.",
+      "learnMore": {
+        "note": "Separate the characterization rule from management or division questions.",
+        "sourceTitle": "California Family Code §760",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=FAM&sectionNum=760."
+      }
+    },
+    {
+      "id": "bar-006",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "civil"
+      },
+      "module": "Civil procedure",
+      "front": "Can a federal judge grant summary judgment on an issue that turns on a genuinely disputed material fact?",
+      "answer": "No.",
+      "fullExplanation": "Rule 56 requires no genuine dispute of material fact and entitlement as a matter of law.",
+      "learnMore": {
+        "note": "Ask whether the dispute could change the outcome under substantive law.",
+        "sourceTitle": "U.S. Courts · Federal Rules of Civil Procedure",
+        "sourceUrl": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure"
+      }
+    },
+    {
+      "id": "bar-007",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "evidence"
+      },
+      "module": "Evidence",
+      "front": "A witness repeats a warning solely to show the listener received it. Is it hearsay for that purpose?",
+      "answer": "Generally no.",
+      "fullExplanation": "The notice is relevant regardless of whether the underlying claim was true.",
+      "learnMore": {
+        "note": "A nonhearsay purpose does not resolve other admissibility requirements.",
+        "sourceTitle": "California Evidence Code §1200",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1200."
+      }
+    },
+    {
+      "id": "bar-008",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "contracts"
+      },
+      "module": "Contracts",
+      "front": "A common-law offer expressly allows acceptance only by email. Is a mailed letter ordinarily enough?",
+      "answer": "No.",
+      "fullExplanation": "An offer may prescribe an exclusive method of acceptance.",
+      "learnMore": {
+        "note": "Distinguish exclusive from merely suggested methods.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-009",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "property"
+      },
+      "module": "Real property",
+      "front": "An owner grants a lasting right to cross the land but no right to possess it. What interest fits?",
+      "answer": "An easement.",
+      "fullExplanation": "It is a defined use right over another’s land, not possession.",
+      "learnMore": {
+        "note": "Compare an easement with a leasehold.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-010",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "constitutional"
+      },
+      "module": "Constitutional law",
+      "front": "A city treats signs praising a policy differently from signs criticizing it solely because of the expressed view. What issue arises?",
+      "answer": "Viewpoint discrimination.",
+      "fullExplanation": "It distinguishes positions on the same issue rather than imposing content-neutral restrictions.",
+      "learnMore": {
+        "note": "Identify the government criterion before selecting a speech analysis.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-011",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "criminal"
+      },
+      "module": "Criminal law and procedure",
+      "front": "How do Miranda custody and interrogation differ?",
+      "answer": "Custody asks about restraint comparable to formal arrest; interrogation concerns questioning or its functional equivalent.",
+      "fullExplanation": "Both generally must be analyzed for the Miranda issue.",
+      "learnMore": {
+        "note": "In an essay, give each element its own fact analysis.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-012",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "business"
+      },
+      "module": "Business associations",
+      "front": "An agent signs a contract within express instructions not shown to the third party. What form of authority is implicated?",
+      "answer": "Actual authority.",
+      "fullExplanation": "The principal’s manifestation to the agent creates actual authority.",
+      "learnMore": {
+        "note": "Apparent authority instead concerns the principal’s manifestations to the third party.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-013",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "trusts"
+      },
+      "module": "Trusts",
+      "front": "A trustee buys trust property personally at fair market value without authorization or informed approval. What issue remains?",
+      "answer": "The duty of loyalty and self-dealing.",
+      "fullExplanation": "Fair price does not alone resolve the conflict from acting on both sides.",
+      "learnMore": {
+        "note": "Identify the duty separately from whether loss occurred.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-014",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "wills"
+      },
+      "module": "Wills and succession",
+      "front": "How do lapse and ademption by extinction differ?",
+      "answer": "Lapse concerns a beneficiary who cannot take; ademption by extinction concerns specifically devised property absent from the estate.",
+      "fullExplanation": "Statutory exceptions can affect either result.",
+      "learnMore": {
+        "note": "Identify the failed gift issue before applying exceptions.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-015",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "remedies"
+      },
+      "module": "Remedies",
+      "front": "What must a claimant typically establish about legal remedies when seeking a permanent injunction?",
+      "answer": "That legal remedies are inadequate.",
+      "fullExplanation": "Other merits and equitable requirements still apply.",
+      "learnMore": {
+        "note": "Do not assume that anyone proving a wrong automatically gets an injunction.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-016",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "BAR": "performance"
+      },
+      "module": "Performance test skills",
+      "front": "A practice performance test supplies a task memo, a fact file and a library. Which should determine the deliverable and authorities you use?",
+      "answer": "Follow the task memo and organize the supplied facts and authorities around that assignment.",
+      "fullExplanation": "The exercise tests using a supplied record rather than reciting unrelated memorized doctrine.",
+      "learnMore": {
+        "note": "Start a short outline with audience, requested format, issues and record facts.",
+        "sourceTitle": "State Bar of California · Exam scope",
+        "sourceUrl": "https://www.calbar.ca.gov/admissions/examinations/california-bar-examination/scope-california-bar-examination"
+      }
+    },
+    {
+      "id": "bar-017",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "BAR": "torts"
+      },
+      "module": "Torts",
+      "front": "A person breaches a duty but the injury happened independently of anything the person did. Which issue is most directly raised?",
+      "answer": "Causation.",
+      "fullExplanation": "Breach and injury must be linked in the required way.",
+      "learnMore": {
+        "note": "Distinguish factual and legal limits on liability.",
+        "sourceTitle": "Judicial Council of California · CACI",
+        "sourceUrl": "https://courts.ca.gov/partners/california-civil-jury-instructions-caci"
+      },
+      "choices": [
+        "Formation.",
+        "Causation.",
+        "Duty alone.",
+        "Hearsay."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "bar-018",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "BAR": "civil"
+      },
+      "module": "Civil procedure",
+      "front": "A federal judge considers matters outside the pleadings on a Rule 12(b)(6) motion and no exception applies. What procedure generally follows?",
+      "answer": "Treat it as summary judgment and allow a reasonable opportunity to present relevant material.",
+      "fullExplanation": "Rule 12(d) connects such outside material to Rule 56.",
+      "learnMore": {
+        "note": "Do not confuse conversion with trial.",
+        "sourceTitle": "U.S. Courts · Federal Rules of Civil Procedure",
+        "sourceUrl": "https://www.uscourts.gov/forms-rules/current-rules-practice-procedure/federal-rules-civil-procedure"
+      },
+      "choices": [
+        "Treat it as summary judgment and allow a reasonable opportunity to present relevant material.",
+        "Rule on the original motion without notice.",
+        "Treat it as an automatic amendment.",
+        "Immediately conduct a trial."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "bar-019",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "BAR": "responsibility"
+      },
+      "module": "Professional responsibility",
+      "front": "A consentable material-limitation conflict arises between two represented clients. What consent is required under California Rule 1.7?",
+      "answer": "Informed written consent from each affected client.",
+      "fullExplanation": "The requirements for a consentable conflict do not eliminate the written-consent rule.",
+      "learnMore": {
+        "note": "Review Rules 1.7(b) and (d), including whether the conflict is consentable at all.",
+        "sourceTitle": "State Bar of California · Rules of Professional Conduct",
+        "sourceUrl": "https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-1-lawyer-client-relationship"
+      },
+      "choices": [
+        "Oral consent from both.",
+        "Written consent from only one.",
+        "No consent with generic prior disclosure.",
+        "Informed written consent from each affected client."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "bar-020",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "BAR": "evidence"
+      },
+      "module": "Evidence",
+      "front": "An out-of-court warning is offered only to show that the owner heard it, not to prove the stated hazard existed. What is the best hearsay analysis?",
+      "answer": "It is not hearsay for that limited purpose, subject to other admissibility issues.",
+      "fullExplanation": "Notice does not depend on the truth of the warning.",
+      "learnMore": {
+        "note": "Then consider foundation and other limitations.",
+        "sourceTitle": "California Evidence Code §1200",
+        "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EVID&sectionNum=1200."
+      },
+      "choices": [
+        "Exclude every out-of-court statement.",
+        "Exclude unless the speaker is unavailable.",
+        "It is not hearsay for that limited purpose, subject to other admissibility issues.",
+        "Admit every warning for its truth."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "bar-021",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "BAR": "torts"
+      },
+      "module": "Torts",
+      "front": "The defendant breaches a duty; credible evidence shows the injury was wholly caused by an unrelated event. Which element is missing?",
+      "answer": "Causation.",
+      "fullExplanation": "Duty, breach and injury do not establish the missing causal link.",
+      "learnMore": {
+        "note": "Check which element the facts affirmatively rule out.",
+        "sourceTitle": "Judicial Council of California · CACI",
+        "sourceUrl": "https://courts.ca.gov/partners/california-civil-jury-instructions-caci"
+      },
+      "choices": [
+        "Damage.",
+        "Causation.",
+        "Breach.",
+        "Notice."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    }
+  ]
+}

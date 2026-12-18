@@ -1,0 +1,405 @@
+{
+  "key": "FE",
+  "blueprint": {
+    "issuer": "NCEES",
+    "outline": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf",
+    "domains": {
+      "math": [
+        "Mathematics & statistics"
+      ],
+      "ethics": [
+        "Ethics & professional practice"
+      ],
+      "econ": [
+        "Engineering economics"
+      ],
+      "statics": [
+        "Statics"
+      ],
+      "dynamics": [
+        "Dynamics"
+      ],
+      "mechanics": [
+        "Mechanics of materials"
+      ],
+      "materials": [
+        "Materials"
+      ],
+      "fluids": [
+        "Fluid mechanics"
+      ],
+      "survey": [
+        "Surveying"
+      ],
+      "water": [
+        "Water resources & environmental"
+      ],
+      "structural": [
+        "Structural engineering"
+      ],
+      "geo": [
+        "Geotechnical engineering"
+      ],
+      "transport": [
+        "Transportation engineering"
+      ],
+      "construction": [
+        "Construction engineering"
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "fe-001",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "math"
+      },
+      "module": "Mathematics & statistics",
+      "front": "What does standard deviation describe?",
+      "answer": "The spread of values around their mean.",
+      "fullExplanation": "Larger standard deviation means greater spread, not necessarily a larger mean.",
+      "learnMore": {
+        "note": "Its units match the observations, while variance has squared units.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-002",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "ethics"
+      },
+      "module": "Ethics & professional practice",
+      "front": "What should you do when asked to take professional responsibility for work outside your competence?",
+      "answer": "Decline or obtain appropriately qualified oversight without misrepresenting your competence.",
+      "fullExplanation": "Professional judgment includes recognizing the limits of your training.",
+      "learnMore": {
+        "note": "Consider both authority and competence to do the work.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-003",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "econ"
+      },
+      "module": "Engineering economics",
+      "front": "At 10% interest annually, what is the present value of $121 received in two years?",
+      "answer": "$100.",
+      "fullExplanation": "Divide $121 by 1.10 squared.",
+      "learnMore": {
+        "note": "Check by compounding $100 to $110, then $121.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-004",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "statics"
+      },
+      "module": "Statics",
+      "front": "A 12 N force acts perpendicular to a 0.5 m lever. What is the moment about the pivot?",
+      "answer": "6 N·m.",
+      "fullExplanation": "Multiply force by perpendicular distance.",
+      "learnMore": {
+        "note": "A force passing through the pivot produces no moment about it.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-005",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "dynamics"
+      },
+      "module": "Dynamics",
+      "front": "An object starts at 2 m/s and accelerates at 3 m/s² in the same direction for 4 s. Its final speed?",
+      "answer": "14 m/s.",
+      "fullExplanation": "Add 3 × 4 = 12 m/s to 2 m/s.",
+      "learnMore": {
+        "note": "Check that acceleration times time gives units of speed.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-006",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "mechanics"
+      },
+      "module": "Mechanics of materials",
+      "front": "In an idealized model, 6,000 N of axial force acts uniformly over 300 mm². What is average normal stress?",
+      "answer": "20 MPa.",
+      "fullExplanation": "Divide to get 20 N/mm², equivalent to 20 MPa.",
+      "learnMore": {
+        "note": "Average stress does not capture local stress concentrations.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-007",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "materials"
+      },
+      "module": "Materials",
+      "front": "What separates elastic and plastic deformation?",
+      "answer": "Elastic deformation recovers on unloading; plastic deformation leaves permanent change.",
+      "fullExplanation": "Unloading is the test of recovery.",
+      "learnMore": {
+        "note": "Think of a metal wire that retains a kink.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-008",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "fluids"
+      },
+      "module": "Fluid mechanics",
+      "front": "In steady idealized pipe flow, Q is 0.03 m³/s and area is 0.015 m². What is mean speed?",
+      "answer": "2 m/s.",
+      "fullExplanation": "Use speed = Q ÷ area.",
+      "learnMore": {
+        "note": "For the same incompressible flow, a smaller section has higher mean speed.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-009",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "survey"
+      },
+      "module": "Surveying",
+      "front": "A benchmark is 100.00 m, backsight 1.25 m and foresight 0.75 m. What is the new elevation?",
+      "answer": "100.50 m.",
+      "fullExplanation": "Instrument height is 101.25 m, minus foresight.",
+      "learnMore": {
+        "note": "For one setup, change equals backsight minus foresight.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-010",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "water"
+      },
+      "module": "Water resources & environmental",
+      "front": "Ideal streams of 2 L/s at 3 mg/L and 1 L/s at 9 mg/L mix with no losses. What is concentration?",
+      "answer": "5 mg/L.",
+      "fullExplanation": "Total loading is 15 mg/s and total flow 3 L/s.",
+      "learnMore": {
+        "note": "Average concentrations directly only when flows are equal.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-011",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "structural"
+      },
+      "module": "Structural engineering",
+      "front": "How do a planar pin and roller differ in idealized models?",
+      "answer": "A pin restrains translation in two directions; a roller restrains translation normal to the surface.",
+      "fullExplanation": "Neither idealized support supplies a reaction moment.",
+      "learnMore": {
+        "note": "A roller reaction on an inclined surface is not vertical in general.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-012",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "FE": "geo"
+      },
+      "module": "Geotechnical engineering",
+      "front": "A sample has total volume 500 cm³ and solids volume 300 cm³. What is porosity?",
+      "answer": "40%.",
+      "fullExplanation": "Divide void volume 200 cm³ by total volume.",
+      "learnMore": {
+        "note": "Void ratio instead uses solids volume as denominator.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      }
+    },
+    {
+      "id": "fe-013",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "transport"
+      },
+      "module": "Transportation engineering",
+      "front": "Traffic density is 30 vehicles/km and compatible mean speed is 60 km/h. What is flow?",
+      "answer": "1,800 vehicles/h.",
+      "fullExplanation": "Multiply density by speed.",
+      "learnMore": {
+        "note": "With compatible averaging, q = kv.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "0.5 vehicles/h.",
+        "1,800 vehicles/h.",
+        "90 vehicles/h.",
+        "2,000 vehicles/h."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "fe-014",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "construction"
+      },
+      "module": "Construction engineering",
+      "front": "A (2 days) and B (5 days) run in parallel. C (4 days) follows A; D (2 days) follows B. Both branches must finish. How long?",
+      "answer": "7 days.",
+      "fullExplanation": "A–C takes 6, B–D takes 7. The study model finishes at the slower branch.",
+      "learnMore": {
+        "note": "The A–C branch can slip a day without extending this simple schedule.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "7 days.",
+        "6 days.",
+        "8 days.",
+        "13 days."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "fe-015",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "math"
+      },
+      "module": "Mathematics & statistics",
+      "front": "What are the mean and median of 3, 5, 5 and 7 cm?",
+      "answer": "5 cm and 5 cm.",
+      "fullExplanation": "The sum is 20 cm and both middle observations are 5 cm.",
+      "learnMore": {
+        "note": "For an even count, average the middle two ordered values.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "4 cm and 5 cm.",
+        "5 cm and 6 cm.",
+        "6 cm and 5 cm.",
+        "5 cm and 5 cm."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "fe-016",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "statics"
+      },
+      "module": "Statics",
+      "front": "A classroom slider has 18 N east and 7 N west on one line. Which added force balances them?",
+      "answer": "11 N west.",
+      "fullExplanation": "The resultant is 11 N east.",
+      "learnMore": {
+        "note": "For a rigid body, forces on different lines can also require moment balance.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "11 N east.",
+        "25 N west.",
+        "11 N west.",
+        "25 N east."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "fe-017",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "survey"
+      },
+      "module": "Surveying",
+      "front": "Two setups have backsights 1.10 and 0.90 m and foresights 0.80 and 1.40 m. What is net elevation change?",
+      "answer": "−0.20 m.",
+      "fullExplanation": "Subtract 2.20 m from 2.00 m.",
+      "learnMore": {
+        "note": "Elevation change is independent of the benchmark reference elevation.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "+0.20 m.",
+        "−0.20 m.",
+        "−0.40 m.",
+        "+4.20 m."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "fe-018",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "FE": "water"
+      },
+      "module": "Water resources & environmental",
+      "front": "A classroom tank of 200 L at 4 mg/L receives 200 L of clean water, with no outflow or loss. Concentration after mixing?",
+      "answer": "2 mg/L.",
+      "fullExplanation": "The 800 mg of constituent is unchanged while volume doubles.",
+      "learnMore": {
+        "note": "Continuous flow would need a different model.",
+        "sourceTitle": "NCEES · FE Civil exam specifications (scope)",
+        "sourceUrl": "https://ncees.org/wp-content/uploads/FE-Civil-CBT-specs-1.pdf"
+      },
+      "choices": [
+        "2 mg/L.",
+        "1 mg/L.",
+        "4 mg/L.",
+        "8 mg/L."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    }
+  ]
+}

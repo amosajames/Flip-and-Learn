@@ -1,0 +1,1087 @@
+{
+  "key": "SAT",
+  "blueprint": {
+    "issuer": "College Board",
+    "outline": "https://satsuite.collegeboard.org/sat/whats-on-the-test",
+    "domains": {
+      "math": [
+        "Math",
+        50
+      ],
+      "rw": [
+        "Reading and Writing",
+        50
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "sat-m01",
+      "level": 1,
+      "front": "If 4x − 7 = 13, what is x?",
+      "answer": "5",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Add 7 to each side to get 4x = 20, then divide both sides by 4 to get 5.",
+      "learnMore": {
+        "note": "Use inverse operations in reverse order: undo subtraction, then undo multiplication. Check by substituting 5 into the original equation.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "5",
+        "1.5",
+        "6",
+        "20"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-m02",
+      "level": 2,
+      "front": "A studio charges $18 to reserve a room plus $12 for each hour. What does the 18 represent in C = 12h + 18?",
+      "answer": "The room cost before any hours are added",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "When h = 0, C = 18. The constant is the reservation fee; 12 is the amount added per hour.",
+      "learnMore": {
+        "note": "In y = mx + b, m describes change per unit and b gives the prediction at zero. Check which quantity has units of dollars per hour.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "The cost of two hours",
+        "The hourly rate",
+        "The room cost before any hours are added",
+        "The maximum amount paid"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-m03",
+      "level": 3,
+      "front": "What is x + y if 3x + 2y = 21 and 2x + 3y = 24?",
+      "answer": "9",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Add the equations: 5x + 5y = 45, so x + y = 9. The question doesn’t require solving for x and y separately.",
+      "learnMore": {
+        "note": "If a question asks for an expression in two unknowns, add or subtract equations to isolate the expression before trying to find each variable.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "6",
+        "9",
+        "15",
+        "45"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-m04",
+      "level": 4,
+      "front": "For what value of k does the system 6x − 9y = 15 and kx + 6y = 8 have no solution?",
+      "answer": "−4",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Multiplying the first left side by −2/3 gives −4x + 6y. The scaled right side would be −10, not 8, so k = −4 gives parallel lines with different intercepts.",
+      "learnMore": {
+        "note": "Proportional variable coefficients alone do not mean infinitely many solutions: the right-side constants must also share that same multiplier.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "−9",
+        "4",
+        "6",
+        "−4"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-m05",
+      "level": 1,
+      "front": "Which expression is equivalent to x² + 7x + 12?",
+      "answer": "(x + 3)(x + 4)",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The numbers 3 and 4 multiply to 12 and add to 7, so (x + 3)(x + 4) expands to the given expression.",
+      "learnMore": {
+        "note": "For x² + bx + c, the two constants must meet two tests simultaneously: their sum is b and their product is c.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "(x + 2)(x + 6)",
+        "(x − 3)(x − 4)",
+        "(x + 3)(x + 4)",
+        "(x + 1)(x + 12)"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-m06",
+      "level": 2,
+      "front": "A colony starts at 350 organisms and grows by 8% each week. What model gives its predicted size after w weeks?",
+      "answer": "350(1.08)ʷ",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Each week keeps 100% of the previous count and adds 8%, multiplying by 1.08 repeatedly.",
+      "learnMore": {
+        "note": "A fixed percent change is exponential; a fixed number added per period is linear. A decay rate of 8% would use 0.92.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "350 + 8w",
+        "350(0.08)ʷ",
+        "350(0.92)ʷ",
+        "350(1.08)ʷ"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-m07",
+      "level": 3,
+      "front": "If f(x) = 2(x − 3)² + 5, for how many real numbers x does f(x) = 3?",
+      "answer": "0",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "A square is nonnegative, so 2(x − 3)² + 5 is at least 5 for every real x. It cannot equal 3.",
+      "learnMore": {
+        "note": "Vertex form gives the minimum or maximum without solving. If the leading coefficient is positive, the horizontal line below the vertex misses the graph.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-m08",
+      "level": 4,
+      "front": "The equation x² − 10x + c = 0 has two real solutions whose difference is 6. What is c?",
+      "answer": "16",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Complete the square: (x − 5)² = 25 − c. The roots are symmetric about 5; their difference of 6 puts them 3 units on either side. Thus 25 − c = 9 and c = 16.",
+      "learnMore": {
+        "note": "A quadratic’s roots sit symmetrically around its axis. When you know their separation, half of that distance is each root’s distance from the axis.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "9",
+        "16",
+        "25",
+        "34"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-m09",
+      "level": 1,
+      "front": "A 12-ounce bag costs $3.60. What is its price per ounce?",
+      "answer": "$0.30",
+      "format": "single-best-answer",
+      "module": "Problem-Solving and Data Analysis",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Divide the total price by the number of ounces: $3.60 ÷ 12 = $0.30 per ounce.",
+      "learnMore": {
+        "note": "Put the units you want to report on top of the fraction: dollars divided by ounces gives dollars per ounce.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/problem-solving"
+      },
+      "choices": [
+        "$0.20",
+        "$0.25",
+        "$0.30",
+        "$4.32"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-m10",
+      "level": 2,
+      "front": "A jacket costs $80. Its price decreases by 25%, then the discounted price increases by 10%. What is the final price?",
+      "answer": "$66",
+      "format": "single-best-answer",
+      "module": "Problem-Solving and Data Analysis",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The discount gives $80 × 0.75 = $60. The increase acts on $60, so the final price is $60 × 1.10 = $66.",
+      "learnMore": {
+        "note": "Successive percentage changes multiply their factors. A 25% cut and a 10% increase do not combine to a 15% cut because the percentage bases differ.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/problem-solving"
+      },
+      "choices": [
+        "$66",
+        "$68",
+        "$72",
+        "$74"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-m11",
+      "level": 3,
+      "front": "Of 80 club members, 30 are seniors. Of those seniors, 12 prefer ceramics. Of the 50 other members, 8 prefer ceramics. A member who prefers ceramics is selected randomly. What is the probability that the member is a senior?",
+      "answer": "3/5",
+      "format": "single-best-answer",
+      "module": "Problem-Solving and Data Analysis",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Restrict to the 20 people who prefer ceramics: 12 seniors plus 8 others. The requested probability is 12/20 = 3/5.",
+      "learnMore": {
+        "note": "For conditional probability, underline the given subgroup first. Only that subgroup belongs in the denominator.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/problem-solving"
+      },
+      "choices": [
+        "3/20",
+        "2/5",
+        "1/4",
+        "3/5"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-m12",
+      "level": 4,
+      "front": "Six measurements have mean 14 and range 16. A seventh measurement of 14 is added. Which quantity must remain unchanged?",
+      "answer": "Mean and range",
+      "format": "single-best-answer",
+      "module": "Problem-Solving and Data Analysis",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The new mean is (6 × 14 + 14)/7 = 14. The old mean lies between the old minimum and maximum, so adding it cannot extend the range. The median can change.",
+      "learnMore": {
+        "note": "Adding a value equal to the original mean preserves that mean. Unlike the mean, the median depends on the positions of sorted observations.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/problem-solving"
+      },
+      "choices": [
+        "Mean only",
+        "Mean and range",
+        "Mean and median",
+        "Median and range"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-m13",
+      "level": 1,
+      "front": "A right triangle has legs measuring 7 and 24. What is the hypotenuse length?",
+      "answer": "25",
+      "format": "single-best-answer",
+      "module": "Geometry and Trigonometry",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The hypotenuse squared is 7² + 24² = 49 + 576 = 625, so its positive length is 25.",
+      "learnMore": {
+        "note": "The hypotenuse is the side opposite the right angle. It must be longer than either leg, which makes 17 impossible.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/geometry-trigonometry"
+      },
+      "choices": [
+        "25",
+        "17",
+        "31",
+        "49"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-m14",
+      "level": 2,
+      "front": "A circular garden has radius 6 meters. What is its area, in square meters?",
+      "answer": "36π",
+      "format": "single-best-answer",
+      "module": "Geometry and Trigonometry",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The circle’s area is πr² = π(6²) = 36π square meters.",
+      "learnMore": {
+        "note": "Circumference measures a length and uses 2πr; area measures a surface and uses πr². Look at the requested units.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/geometry-trigonometry"
+      },
+      "choices": [
+        "6π",
+        "12π",
+        "18π",
+        "36π"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-m15",
+      "level": 3,
+      "front": "The legs adjacent and opposite an acute angle θ of a right triangle measure 20 and 21, respectively. What is sin θ?",
+      "answer": "21/29",
+      "format": "single-best-answer",
+      "module": "Geometry and Trigonometry",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The hypotenuse is √(20² + 21²) = 29. Sine is opposite divided by hypotenuse, so sin θ = 21/29.",
+      "learnMore": {
+        "note": "The chosen angle changes which leg is opposite or adjacent. The hypotenuse never changes roles.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/geometry-trigonometry"
+      },
+      "choices": [
+        "20/29",
+        "21/29",
+        "21/20",
+        "20/21"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-m16",
+      "level": 4,
+      "front": "A circle has equation (x − 2)² + (y + 3)² = 25. The radius to (5, 1) is perpendicular to the tangent there. What is the tangent’s slope?",
+      "answer": "−3/4",
+      "format": "single-best-answer",
+      "module": "Geometry and Trigonometry",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The center is (2, −3). The radius rises 4 and runs 3, so its slope is 4/3. The perpendicular tangent has slope −3/4.",
+      "learnMore": {
+        "note": "A radius and tangent meet at a right angle at the point of tangency. Nonvertical perpendicular lines have slopes whose product is −1.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/geometry-trigonometry"
+      },
+      "choices": [
+        "4/3",
+        "3/4",
+        "−3/4",
+        "−4/3"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-m17",
+      "level": 4,
+      "front": "A line through (2, 11) and (5, 20) crosses the y-axis at what y-value?",
+      "answer": "5",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The slope is (20 − 11)/(5 − 2) = 3. In y = 3x + b, substituting (2, 11) gives b = 5.",
+      "learnMore": {
+        "note": "Once you know the slope, substitute either known point. If both give the same intercept, your calculations agree.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "3",
+        "5",
+        "9",
+        "11"
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-m18",
+      "level": 4,
+      "front": "For x > 0, which expression is equivalent to (x³)²/x⁴?",
+      "answer": "x²",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The numerator is x⁶ because powers multiply. Dividing by x⁴ subtracts exponents, giving x².",
+      "learnMore": {
+        "note": "Multiplying powers with the same base adds exponents; taking a power of a power multiplies them.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "x",
+        "x³",
+        "x⁴",
+        "x²"
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-m19",
+      "level": 4,
+      "front": "A random sample survey estimates that 56% of students in a school support a later start, with a margin of error of 4 percentage points. Which interpretation is supported?",
+      "answer": "A plausible interval for schoolwide support is 52% to 60%.",
+      "format": "single-best-answer",
+      "module": "Problem-Solving and Data Analysis",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Apply the margin of error on both sides of the estimate: 56 − 4 = 52 and 56 + 4 = 60. The interval concerns the population, not uncertainty in counting the responses.",
+      "learnMore": {
+        "note": "A margin of error represents sampling uncertainty around an estimate; it does not fix a biased sampling method.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/problem-solving"
+      },
+      "choices": [
+        "A plausible interval for schoolwide support is 52% to 60%.",
+        "Exactly 56% of all students support it.",
+        "The survey measured a 4% change since last year.",
+        "Between 54% and 58% of respondents must support it."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-m20",
+      "level": 4,
+      "front": "Two similar triangular panels have corresponding side lengths of 9 and 15 inches. If the smaller panel has area 54 square inches, what is the larger panel’s area?",
+      "answer": "150",
+      "format": "single-best-answer",
+      "module": "Geometry and Trigonometry",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "The length scale factor is 15/9 = 5/3. Area scales by (5/3)² = 25/9; 54 × 25/9 = 150.",
+      "learnMore": {
+        "note": "Scaling stretches both dimensions of a surface, so square the side-length factor for area and cube it for volume.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/geometry-trigonometry"
+      },
+      "choices": [
+        "75",
+        "90",
+        "150",
+        "250"
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-m21",
+      "level": 4,
+      "front": "A store offers plans with costs A(n) = 15 + 4n and B(n) = 35 + 2.75n for n sessions. What is the smallest whole number of sessions for which plan B costs less?",
+      "answer": "17",
+      "format": "single-best-answer",
+      "module": "Algebra",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Solve 35 + 2.75n < 15 + 4n to get 20 < 1.25n, so n > 16. The first whole number meeting the strict inequality is 17.",
+      "learnMore": {
+        "note": "At the break-even value, prices are equal. If the question says less rather than at most, exclude the break-even value.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/algebra"
+      },
+      "choices": [
+        "16",
+        "17",
+        "20",
+        "21"
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-m22",
+      "level": 4,
+      "front": "For exactly one real value of x to satisfy x² − 8x + 11 = k, what is k?",
+      "answer": "−5",
+      "format": "single-best-answer",
+      "module": "Advanced Math",
+      "examTags": {
+        "SAT": "math"
+      },
+      "fullExplanation": "Rewrite the left side as (x − 4)² − 5. The only horizontal line meeting this upward parabola once passes through its vertex at height −5.",
+      "learnMore": {
+        "note": "One real root is a tangency condition. You can identify it using the vertex or by setting the quadratic discriminant to zero.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/math/types/advanced-math"
+      },
+      "choices": [
+        "−16",
+        "−11",
+        "0",
+        "−5"
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw01",
+      "level": 1,
+      "front": "During the first month of a community garden’s seed exchange, visitors mostly brought vegetable seeds. By late spring, people were also swapping wildflowers and herbs, and the organizers added separate drawers for each kind. What is the main idea?",
+      "answer": "The variety of seeds grew, and the organizers adapted.",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The exchange expanded from mostly vegetables to vegetables, wildflowers, and herbs. Separate drawers show how the organizers responded.",
+      "learnMore": {
+        "note": "A main-idea answer should account for both the topic and what changes. Avoid answers built on details the passage never compares.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "The garden stopped exchanging vegetable seeds.",
+        "The variety of seeds grew, and the organizers adapted.",
+        "Wildflower seeds were the most expensive seeds.",
+        "Visitors preferred herbs to vegetables."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-rw02",
+      "level": 2,
+      "front": "A museum recorded weekend attendance at three exhibits: textiles, 160; ceramics, 240; photography, 310. On weekdays, the same exhibits counted 140, 230, and 260 visitors, respectively. Which statement is supported?",
+      "answer": "Photography had the most visitors on both schedules.",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Photography led on weekends, 310 compared with 240 and 160, and on weekdays, 260 compared with 230 and 140.",
+      "learnMore": {
+        "note": "Match your arithmetic to the claim. A ranking compares totals within one group; an increase compares the same exhibit across two groups.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Textiles had the greatest weekend increase.",
+        "Ceramics had fewer visitors on weekends.",
+        "Photography had 20 more visitors on weekends.",
+        "Photography had the most visitors on both schedules."
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-rw03",
+      "level": 3,
+      "front": "Researchers observed that the museum’s evening visitors read more wall labels than its morning visitors. But the evening hours usually coincided with smaller crowds, and the morning and evening groups were not assigned randomly. What is the strongest inference?",
+      "answer": "The observations cannot isolate the effect of time of day from other differences.",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Time of day coincided with crowd size, and the groups may differ in other ways. The observation supports an association but does not isolate a cause.",
+      "learnMore": {
+        "note": "To separate two possible causes, design a comparison in which one changes and the other is held constant or balanced across groups.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "The observations cannot isolate the effect of time of day from other differences.",
+        "Fewer people in the evening caused visitors to read more labels.",
+        "Morning visitors disliked wall labels.",
+        "Random assignment would make it impossible to compare reading."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-rw04",
+      "level": 4,
+      "front": "An archivist argues that a town newsletter’s repeated coverage of floods reflects an editorial preference rather than an unusual number of local floods. Which finding would most directly support her argument?",
+      "answer": "Nearby papers with comparable flood exposure covered floods less often.",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Comparable exposure holds local flood frequency roughly constant. Different coverage despite similar exposure supports an editorial explanation.",
+      "learnMore": {
+        "note": "To evaluate a proposed explanation, seek evidence that distinguishes it from the strongest rival explanation, not just a fact about the broad topic.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Residents kept some copies of the newsletter for decades.",
+        "A printer reduced the publication’s page count after a flood.",
+        "Nearby papers with comparable flood exposure covered floods less often.",
+        "The newsletter’s flood articles often featured interviews with residents."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-rw05",
+      "level": 1,
+      "front": "A sidewalk map is useful only if it is current. The neighborhood group therefore updates its map after construction crews change a crossing. In this context, what does ‘current’ mean?",
+      "answer": "Recent and up to date",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The map is revised after conditions change, so current means it reflects the latest crossing information.",
+      "learnMore": {
+        "note": "Before looking at meanings, replace the target word with a plain phrase that follows from the surrounding explanation.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Flowing rapidly",
+        "Recent and up to date",
+        "Widely distributed",
+        "Easy to read"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-rw06",
+      "level": 2,
+      "front": "A historian notes that early city maps often omitted winding footpaths. She then describes a surveyor who carefully drew footpaths connecting factories to rail stations. What is the purpose of the second sentence?",
+      "answer": "To present an exception to the pattern in the first sentence",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The first sentence describes a common omission; the surveyor who drew footpaths provides a specific exception.",
+      "learnMore": {
+        "note": "For a function question, identify the relationship between sentences: an exception narrows a generalization, while an example illustrates it.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "To present an exception to the pattern in the first sentence",
+        "To show that all early city maps omitted footpaths",
+        "To explain why factories closed",
+        "To compare early and recent rail stations"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-rw07",
+      "level": 3,
+      "front": "Text 1: A researcher recommends preserving worn tools because their scuffs show how owners actually handled them. Text 2: Another researcher agrees that workshop tools are valuable evidence but says dents alone cannot identify specific practices, since different habits can produce similar marks. Where do the texts differ?",
+      "answer": "How confidently particular practices can be inferred from wear marks",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Both authors value the tools; the second author adds a reason to be more cautious about interpreting specific marks.",
+      "learnMore": {
+        "note": "For paired passages, summarize each position in one line. Then compare their claims rather than confusing a difference in certainty with opposite conclusions.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Whether workshop tools ever show wear",
+        "Whether researchers should study the past",
+        "Whether a tool is a physical object",
+        "How confidently particular practices can be inferred from wear marks"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-rw08",
+      "level": 4,
+      "front": "A composer describes silence in an ensemble piece as an active ingredient. She points out that a precisely timed pause can make listeners expect a chord that never arrives, while the same length of silence at the end simply signals closure. Why does the author contrast the two pauses?",
+      "answer": "To illustrate how position can change the effect of the same musical element",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The pauses last equally long but occur in different places and create different effects. The contrast isolates position rather than duration.",
+      "learnMore": {
+        "note": "On purpose questions, ask what the chosen example controls and what it changes. The meaningful contrast often captures the author’s reasoning.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "To criticize endings that signal closure too clearly",
+        "To argue that the first pause lasted longer",
+        "To illustrate how position can change the effect of the same musical element",
+        "To suggest that audiences hear only the final sounds"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-rw09",
+      "level": 1,
+      "front": "The first version of the bird feeder had a narrow opening. Small birds could easily pass through it. ___, larger birds could not reach the seeds. Which transition fits best?",
+      "answer": "Nevertheless",
+      "format": "single-best-answer",
+      "module": "Expression of Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The second bird group has an opposite outcome. ‘Nevertheless’ is the only option signaling contrast.",
+      "learnMore": {
+        "note": "Choose a transition for the relationship, not its tone. ‘Similarly’ signals agreement; ‘for instance’ introduces an example.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "For instance",
+        "Similarly",
+        "Nevertheless",
+        "In other words"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "sat-rw10",
+      "level": 2,
+      "front": "Notes: Mira Chen designed a solar-powered lantern. Its handle folds into a stand. It was unveiled at a town fair. The writer wants to emphasize the lantern’s flexible physical design. Which sentence best serves that goal?",
+      "answer": "The lantern’s folding handle also works as a stand.",
+      "format": "single-best-answer",
+      "module": "Expression of Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Only the first choice explains how the same handle performs a second physical function. The other choices focus on power, venue, or designer.",
+      "learnMore": {
+        "note": "Start with the stated rhetorical goal, then select only notes that serve it. A true detail can still be irrelevant to the goal.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "The lantern’s folding handle also works as a stand.",
+        "Mira Chen showed a lantern at the town fair.",
+        "The lantern relies on solar power rather than disposable batteries.",
+        "A town fair included a product designed by Mira Chen."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-rw11",
+      "level": 3,
+      "front": "A county opened a series of shaded rest areas to improve trail access in summer. The improvements failed to draw more midday walkers, but more early-morning walkers began stopping along the route. ___, the rest areas changed how some residents used the trail without resolving the specific problem officials targeted. Which transition best frames the last sentence?",
+      "answer": "In short",
+      "format": "single-best-answer",
+      "module": "Expression of Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The last sentence synthesizes both findings and evaluates the outcome. ‘In short’ appropriately introduces that summary.",
+      "learnMore": {
+        "note": "A conclusion compresses evidence into an overall takeaway. ‘For example’ should lead to a particular instance, not sum up an entire contrast.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Similarly",
+        "For example",
+        "Meanwhile",
+        "In short"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-rw12",
+      "level": 4,
+      "front": "Notes: Pool A is a permanent pond; adult frogs were seen there in eight surveys. Pool B dries in August; adult frogs were seen there in four surveys. Eggs were found only at Pool B. The writer wants to distinguish adult sightings from evidence of breeding. Which sentence best serves that goal?",
+      "answer": "Although adult frogs were seen more often at Pool A, only Pool B held eggs, evidence that breeding occurred there.",
+      "format": "single-best-answer",
+      "module": "Expression of Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The second choice includes both the adult-sighting comparison and the evidence from eggs without claiming that it establishes breeding frequency.",
+      "learnMore": {
+        "note": "When synthesizing evidence, separate the measurements. Presence, activity, and successful outcomes are not interchangeable indicators.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Pool A had more adult sightings and never dries out.",
+        "Although adult frogs were seen more often at Pool A, only Pool B held eggs, evidence that breeding occurred there.",
+        "Because Pool B dries in August, fewer adults bred there than at Pool A.",
+        "Both pools supported equally successful breeding because both held adults."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-rw13",
+      "level": 1,
+      "front": "The two wooden boxes on the workbench ___ different sizes. Which choice completes the sentence correctly?",
+      "answer": "are",
+      "format": "single-best-answer",
+      "module": "Standard English Conventions",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The subject is the plural ‘boxes,’ so ‘are’ agrees with it. ‘Workbench’ is inside a phrase and does not determine agreement.",
+      "learnMore": {
+        "note": "To find the subject, cross out an intervening prepositional phrase such as ‘on the workbench.’ Then match verb number to the subject.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "are",
+        "is",
+        "was",
+        "has been"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-rw14",
+      "level": 2,
+      "front": "The bridge reopened ___ the crew kept one lane closed until evening. Which choice produces a standard sentence?",
+      "answer": "at noon, but",
+      "format": "single-best-answer",
+      "module": "Standard English Conventions",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The two independent clauses are joined with a comma and the coordinating conjunction but. The phrase at noon belongs to the first clause.",
+      "learnMore": {
+        "note": "A comma alone cannot usually join two independent clauses. Test each side by checking whether it can stand as a sentence.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "at noon, but",
+        "at noon,",
+        "at noon but,",
+        "at noon the"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "sat-rw15",
+      "level": 3,
+      "front": "Reviewing the buried cables before digging, ___ Which choice avoids a dangling modifier?",
+      "answer": "the repair team identified a line that needed protection.",
+      "format": "single-best-answer",
+      "module": "Standard English Conventions",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The repair team did the reviewing, so it should be the subject directly after the opening modifier. A site, line, or location cannot review cables.",
+      "learnMore": {
+        "note": "For any opening participial phrase, ask who performed the action. The main clause should name that actor immediately afterward.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "the repair site was declared safe by the team.",
+        "the repair team identified a line that needed protection.",
+        "a line that needed protection was identified.",
+        "the location of the next inspection became obvious."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "sat-rw16",
+      "level": 4,
+      "front": "The theater company invited its three founders ___ the lighting designer, the first director, and the founding choreographer ___ to review the archive. Which pair of punctuation marks correctly sets off the explanatory list?",
+      "answer": "dash; dash",
+      "format": "single-best-answer",
+      "module": "Standard English Conventions",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Paired dashes enclose the explanatory list and allow the main sentence to continue. The list already includes internal commas, so the dashes clearly mark its outer boundaries.",
+      "learnMore": {
+        "note": "Remove the interruption to check the sentence skeleton: ‘The theater company invited its three founders to review the archive.’ Paired punctuation keeps that structure intact.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "semicolon; semicolon",
+        "colon; comma",
+        "dash; comma",
+        "dash; dash"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "id": "sat-rw17",
+      "level": 4,
+      "front": "A neighborhood shuttle operated for two months. It recorded 360 rides in April and 420 in May after a library stop was added. No information was collected on why people rode. Which statement is supported?",
+      "answer": "The shuttle recorded 60 more rides in May than in April.",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The change was 420 − 360 = 60 rides. The counts do not tell us how many rode to the library or why they used the shuttle.",
+      "learnMore": {
+        "note": "Keep data-based answers within what was actually measured. Timing after an intervention is not alone evidence of cause.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "The library stop was the sole cause of every extra ride.",
+        "Sixty riders in May exclusively used the library stop.",
+        "The shuttle recorded 60 more rides in May than in April.",
+        "April rides represented 60% of total rides."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw18",
+      "level": 4,
+      "front": "A radio producer calls the final interview ‘spare’: she retained only three brief answers and cut the introduction and background music. What does ‘spare’ most nearly mean here?",
+      "answer": "Stripped down to the essentials",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The producer removed most surrounding material and kept a few short answers, demonstrating that the interview is minimal in style.",
+      "learnMore": {
+        "note": "Notice the word’s grammatical role as well as the context: an adjective describing a finished interview is not a noun meaning a backup.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "A backup recording",
+        "Stripped down to the essentials",
+        "Longer than expected",
+        "Placed far from the other interviews"
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw19",
+      "level": 4,
+      "front": "A mural was first painted on the east wall in 1987. By 2004, the wall had deteriorated. ___, volunteers copied the mural onto panels before the wall was repaired. Which transition fits?",
+      "answer": "Consequently",
+      "format": "single-best-answer",
+      "module": "Expression of Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The deterioration helps explain why volunteers copied the mural before repairs. ‘Consequently’ signals a result.",
+      "learnMore": {
+        "note": "Test the transition by paraphrasing the two adjacent ideas using ‘because,’ ‘but,’ or ‘for example.’ This relationship is cause and result.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "Nevertheless",
+        "Similarly",
+        "In other words",
+        "Consequently"
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw20",
+      "level": 4,
+      "front": "The maps, which ___ in separate drawers since the renovation, are now being cataloged. Which choice correctly completes the sentence?",
+      "answer": "have been stored",
+      "format": "single-best-answer",
+      "module": "Standard English Conventions",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "‘Which’ refers to plural ‘maps.’ ‘Have been stored’ agrees with that plural noun and fits a state beginning at the renovation and continuing to now.",
+      "learnMore": {
+        "note": "In a relative clause, identify the noun the relative pronoun refers to. Next, check time clues such as ‘since’ when choosing verb tense.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "have been stored",
+        "has been stored",
+        "is being stored",
+        "stores"
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw21",
+      "level": 4,
+      "front": "A researcher proposes that wetland birds visit floating platforms primarily because the platforms provide cover, not because they are close to shore. Four otherwise identical platforms were observed. Visits: covered and near, 34; covered and far, 33; uncovered and near, 13; uncovered and far, 12. Which comparison best isolates the effect of cover at the far location?",
+      "answer": "33 versus 12",
+      "format": "single-best-answer",
+      "module": "Information and Ideas",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "The two far platforms differ in cover but share distance from shore; they received 33 and 12 visits. The other comparisons change distance, or change both factors.",
+      "learnMore": {
+        "note": "When using data to isolate a variable, hold the other measured factor constant. The largest numerical gap does not necessarily make the best comparison.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "34 versus 33",
+        "13 versus 12",
+        "34 versus 12",
+        "33 versus 12"
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "sat-rw22",
+      "level": 4,
+      "front": "Text 1: Local words on a city library’s signs help patrons feel represented, so adding regional vocabulary is a meaningful step. Text 2: Regional words can be welcoming, but only if paired with familiar alternatives; otherwise, new arrivals may miss service information. How would Text 2 most likely respond to Text 1?",
+      "answer": "It would accept the potential benefit while adding a condition for accessibility.",
+      "format": "single-best-answer",
+      "module": "Craft and Structure",
+      "examTags": {
+        "SAT": "rw"
+      },
+      "fullExplanation": "Text 2 shares the idea that local words can be welcoming, but says familiar equivalents matter so more visitors can understand the signs.",
+      "learnMore": {
+        "note": "When a second author acknowledges a point and limits it, look for an answer that preserves both the agreement and the qualification.",
+        "sourceTitle": "College Board source",
+        "sourceUrl": "https://satsuite.collegeboard.org/sat/whats-on-the-test/reading-writing"
+      },
+      "choices": [
+        "It would reject the idea that vocabulary affects visitors.",
+        "It would endorse replacing all familiar language with regional words.",
+        "It would accept the potential benefit while adding a condition for accessibility.",
+        "It would argue that only staff need to understand signs."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    }
+  ]
+}

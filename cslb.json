@@ -1,0 +1,417 @@
+{
+  "key": "CSLB",
+  "blueprint": {
+    "issuer": "California Contractors State License Board",
+    "outline": "https://www.cslb.ca.gov/Contractors/Applicants/Examination_Study_Guides/",
+    "domains": {
+      "planning": [
+        "Trade: Planning & estimating"
+      ],
+      "framing": [
+        "Trade: Framing & structure"
+      ],
+      "core": [
+        "Trade: Core trades"
+      ],
+      "finish": [
+        "Trade: Finish trades"
+      ],
+      "tradesafety": [
+        "Trade: Safety"
+      ],
+      "licensing": [
+        "Law: Business organization & licensing"
+      ],
+      "finance": [
+        "Law: Business finances"
+      ],
+      "employment": [
+        "Law: Employment"
+      ],
+      "liens": [
+        "Law: Insurance & liens"
+      ],
+      "contracts": [
+        "Law: Contracts"
+      ],
+      "public": [
+        "Law: Public works"
+      ],
+      "businesssafety": [
+        "Law: Safety"
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "cslb-001",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "planning"
+      },
+      "module": "Trade: Planning & estimating",
+      "front": "What is a quantity takeoff?",
+      "answer": "A measured count of materials or work from current project documents.",
+      "fullExplanation": "A takeoff gives quantities. Estimating applies costs and allowances.",
+      "learnMore": {
+        "note": "Compare measured quantities with the assumptions in a bid.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-002",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "framing"
+      },
+      "module": "Trade: Framing & structure",
+      "front": "What is a continuous load path?",
+      "answer": "The connected route by which forces reach the foundation.",
+      "fullExplanation": "One sound member does not establish that the overall route is adequate.",
+      "learnMore": {
+        "note": "Trace the route through connections and members, not just isolated pieces.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-003",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "core"
+      },
+      "module": "Trade: Core trades",
+      "front": "Current framing and plumbing drawings disagree about an opening. What should happen before concealing work?",
+      "answer": "Document and resolve the discrepancy with the responsible team.",
+      "fullExplanation": "Coordination avoids adopting an unapproved interpretation.",
+      "learnMore": {
+        "note": "Distinguish an approved revision from an informal preference.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-004",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "finish"
+      },
+      "module": "Trade: Finish trades",
+      "front": "A substrate fails the finish product’s stated acceptance criteria. What is the best next step?",
+      "answer": "Pause installation and resolve the condition under approved specifications.",
+      "fullExplanation": "Covering a nonconforming substrate hides rather than corrects it.",
+      "learnMore": {
+        "note": "Use product requirements and project specs to define acceptance.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-005",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "tradesafety"
+      },
+      "module": "Trade: Safety",
+      "front": "An unexpected hazard appears in the work area. What is the first priority?",
+      "answer": "Protect people from exposure and escalate through the site’s safety process.",
+      "fullExplanation": "Schedule pressure is not a reason to expose anyone to an unresolved hazard.",
+      "learnMore": {
+        "note": "Have qualified personnel assess the condition.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-006",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "planning"
+      },
+      "module": "Trade: Planning & estimating",
+      "front": "A flooring takeoff is 640 ft². Allow 10% waste and 24 ft² per carton. How many cartons?",
+      "answer": "30 cartons.",
+      "fullExplanation": "640 × 1.10 = 704. Divide by 24 and round up.",
+      "learnMore": {
+        "note": "Round up only after adding waste and converting units.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      }
+    },
+    {
+      "id": "cslb-007",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "licensing"
+      },
+      "module": "Law: Business organization & licensing",
+      "front": "What does a CSLB classification describe?",
+      "answer": "The scope of work authorized, subject to classification rules.",
+      "fullExplanation": "One classification does not automatically authorize all specialty work.",
+      "learnMore": {
+        "note": "Study trade scope separately from business requirements.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-008",
+      "level": 1,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "finance"
+      },
+      "module": "Law: Business finances",
+      "front": "How does cash flow differ from profit?",
+      "answer": "Cash flow tracks cash movement; profit compares revenue with expenses.",
+      "fullExplanation": "A profitable job can still have a cash shortage before customer payment.",
+      "learnMore": {
+        "note": "Place payments and expenses on a timeline.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-009",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "employment"
+      },
+      "module": "Law: Employment",
+      "front": "Does labeling a worker an independent contractor settle their classification?",
+      "answer": "No; apply governing rules to the actual relationship.",
+      "fullExplanation": "A contract label does not remove legal obligations.",
+      "learnMore": {
+        "note": "Compare employment, payroll and coverage rules in the study guide.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-010",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "liens"
+      },
+      "module": "Law: Insurance & liens",
+      "front": "Is a preliminary notice the same as a recorded mechanics lien?",
+      "answer": "No.",
+      "fullExplanation": "Notice may preserve potential rights. A recorded lien asserts a claim against property.",
+      "learnMore": {
+        "note": "Identify the document, its purpose and the applicable deadline separately.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-011",
+      "level": 3,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "contracts"
+      },
+      "module": "Law: Contracts",
+      "front": "For an ordinary $8,500 California home improvement contract with no applicable exception, what is the maximum down payment?",
+      "answer": "$850.",
+      "fullExplanation": "Use the lower of $1,000 or 10% of the contract price.",
+      "learnMore": {
+        "note": "Test both caps; the smaller one controls.",
+        "sourceTitle": "CSLB · Home improvement contracts",
+        "sourceUrl": "https://web.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/What_Is_A_Contract.aspx"
+      }
+    },
+    {
+      "id": "cslb-012",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "public"
+      },
+      "module": "Law: Public works",
+      "front": "What should a contractor verify before applying private-project wage assumptions to a public works bid?",
+      "answer": "The applicable wage, registration and reporting requirements.",
+      "fullExplanation": "A bid should reflect obligations attached to the job.",
+      "learnMore": {
+        "note": "Separate bid costs from ongoing documentation obligations.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-013",
+      "level": 2,
+      "format": "flashcard",
+      "examTags": {
+        "CSLB": "businesssafety"
+      },
+      "module": "Law: Safety",
+      "front": "Why investigate a near miss when nobody was hurt?",
+      "answer": "It can reveal a recurring hazard before injury occurs.",
+      "fullExplanation": "A near miss shows that existing controls may not be adequate.",
+      "learnMore": {
+        "note": "Document findings and follow-up actions through the safety process.",
+        "sourceTitle": "CSLB · Law and Business study guide",
+        "sourceUrl": "https://www.cslb.ca.gov/Resources/StudyGuides/LawStudyGuide.pdf"
+      }
+    },
+    {
+      "id": "cslb-014",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "planning"
+      },
+      "module": "Trade: Planning & estimating",
+      "front": "Rooms A and B need 180 and 220 ft². Room C is excluded. At 8% waste and 25 ft² a carton, how many cartons?",
+      "answer": "18 cartons.",
+      "fullExplanation": "400 × 1.08 = 432. Divide by 25 and round up.",
+      "learnMore": {
+        "note": "Apply waste only to included quantities.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      },
+      "choices": [
+        "18 cartons.",
+        "16 cartons.",
+        "17 cartons.",
+        "20 cartons."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "cslb-015",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "framing"
+      },
+      "module": "Trade: Framing & structure",
+      "front": "A proposed opening conflicts with approved structural details. What should happen first?",
+      "answer": "Hold the affected work and obtain an authorized resolution.",
+      "fullExplanation": "Field convenience is not design approval.",
+      "learnMore": {
+        "note": "Document the conflict and route it to the responsible design professional.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      },
+      "choices": [
+        "Use the later print date without confirming approval.",
+        "Make the change if the owner pays.",
+        "Modify now and document after concealment.",
+        "Hold the affected work and obtain an authorized resolution."
+      ],
+      "correctIndex": 3,
+      "mockOnly": true
+    },
+    {
+      "id": "cslb-016",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "core"
+      },
+      "module": "Trade: Core trades",
+      "front": "An inspection is required before concealment, but the next trade is ready. What should the contractor do?",
+      "answer": "Keep affected work accessible and resequence unrelated work where possible.",
+      "fullExplanation": "A schedule conflict does not satisfy the inspection requirement.",
+      "learnMore": {
+        "note": "Review which inspections apply and notify the responsible parties.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      },
+      "choices": [
+        "Cover it and submit photos later without authorization.",
+        "Substitute an internal walkthrough.",
+        "Keep affected work accessible and resequence unrelated work where possible.",
+        "Cover it to avoid delaying the next trade."
+      ],
+      "correctIndex": 2,
+      "mockOnly": true
+    },
+    {
+      "id": "cslb-017",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "contracts"
+      },
+      "module": "Law: Contracts",
+      "front": "An owner verbally requests extra tile that changes the price of a California home improvement contract. No exception applies. What should happen first?",
+      "answer": "Get a written change order signed by owner and contractor.",
+      "fullExplanation": "The signed order documents agreed changes before the extra work.",
+      "learnMore": {
+        "note": "Separate the original scope from the changed scope and price.",
+        "sourceTitle": "CSLB · Home improvement contracts",
+        "sourceUrl": "https://web.cslb.ca.gov/Consumers/Hire_A_Contractor/Home_Improvement_Contracts/What_Is_A_Contract.aspx"
+      },
+      "choices": [
+        "Start and add cost to the final invoice.",
+        "Get a written change order signed by owner and contractor.",
+        "Record a note only in the site log.",
+        "Get approval only from the supplier."
+      ],
+      "correctIndex": 1,
+      "mockOnly": true
+    },
+    {
+      "id": "cslb-018",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "licensing"
+      },
+      "module": "Law: Business organization & licensing",
+      "front": "A B contractor lacks the matching specialty classification and is offered a plumbing-only subcontract. Do they qualify simply by subcontracting it again?",
+      "answer": "No; the requisite specialty classification applies to this single-trade subcontract.",
+      "fullExplanation": "The subcontract rule differs from the prime contract provisions in this scenario.",
+      "learnMore": {
+        "note": "Compare prime and subcontract rules in BPC §7057(b).",
+        "sourceTitle": "CSLB · 2026 California Contractors License Law and Reference Book",
+        "sourceUrl": "https://www2.cslb.ca.gov/Resources/GuidesAndPublications/2026/2026_CSLB_Law_Book.pdf"
+      },
+      "choices": [
+        "No; the requisite specialty classification applies to this single-trade subcontract.",
+        "Yes, if the owner approves.",
+        "Yes, any B license suffices.",
+        "Yes, if the other contractor performs all of it."
+      ],
+      "correctIndex": 0,
+      "mockOnly": true
+    },
+    {
+      "id": "cslb-019",
+      "level": 4,
+      "format": "single-best-answer",
+      "examTags": {
+        "CSLB": "finish"
+      },
+      "module": "Trade: Finish trades",
+      "front": "A submitted finish differs from the specification, but a supplier says it is equivalent. What is the appropriate exam response?",
+      "answer": "Seek the required substitution review and approval before installing.",
+      "fullExplanation": "Equivalence and authorization are separate questions.",
+      "learnMore": {
+        "note": "Check contract procedures and record approvals.",
+        "sourceTitle": "CSLB · General Building (B) study guide",
+        "sourceUrl": "https://cslb.ca.gov/resources/studyguides/bstudyguide.pdf"
+      },
+      "choices": [
+        "Use it if the supplier promises it will work.",
+        "Install first and request approval later.",
+        "Use it without documenting the change if price is unchanged.",
+        "Seek the required substitution review and approval before installing."
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

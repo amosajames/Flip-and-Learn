@@ -1,0 +1,687 @@
+{
+  "key": "CAPM",
+  "blueprint": {
+    "issuer": "Project Management Institute",
+    "outline": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+    "domains": {
+      "fundamentals": [
+        "Fundamentals & core concepts",
+        36
+      ],
+      "predictive": [
+        "Predictive & plan-based approaches",
+        17
+      ],
+      "agile": [
+        "Agile frameworks & methods",
+        20
+      ],
+      "analysis": [
+        "Business analysis",
+        27
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "wave-capm-001",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "What distinguishes a project from ongoing operations?",
+      "answer": "A project is temporary and creates a distinct result.",
+      "fullExplanation": "Operations repeat or maintain an existing service; a project has a defined endpoint.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Creating a screening form is a project; processing those forms routinely is operations."
+      }
+    },
+    {
+      "id": "wave-capm-002",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "Who is a project stakeholder?",
+      "answer": "Someone who can affect, be affected by, or perceive themselves as affected by the project.",
+      "fullExplanation": "Stakeholders need not belong to the project team.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Include users, suppliers, sponsors and groups affected after release."
+      }
+    },
+    {
+      "id": "wave-capm-003",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "What is a project constraint?",
+      "answer": "A limitation the project must work within.",
+      "fullExplanation": "A fixed deadline or budget cap limits choices.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "An assumption is something treated as true for planning, not itself a limit."
+      }
+    },
+    {
+      "id": "wave-capm-004",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "A supplier might miss delivery, but nothing has happened. Risk or issue?",
+      "answer": "Risk.",
+      "fullExplanation": "The event remains uncertain.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Track a trigger and a response owner."
+      }
+    },
+    {
+      "id": "wave-capm-005",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "What should an executive sponsor hear first about a delay?",
+      "answer": "The impact, decision needed, and timing.",
+      "fullExplanation": "A sponsor needs enough information to act.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Provide the activity log separately when useful."
+      }
+    },
+    {
+      "id": "wave-capm-006",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "Two teams disagree on who owns a handoff. What can clarify this?",
+      "answer": "A responsibility assignment matrix or equivalent agreement.",
+      "fullExplanation": "Map the work to roles to expose gaps and overlaps.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "A RACI-style model distinguishes execution, accountability, consultation and notification."
+      }
+    },
+    {
+      "id": "wave-capm-007",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "The success measure no longer reflects the business objective. What should happen?",
+      "answer": "Discuss the impact and agree on any revised criteria with decision makers.",
+      "fullExplanation": "Changing it silently breaks comparability; retaining it blindly can reward the wrong outcome.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Record old and new definitions and who approved the change."
+      }
+    },
+    {
+      "id": "wave-capm-008",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "A requester wants another deliverable but leaves staffing and the deadline unchanged. What comes first?",
+      "answer": "Assess the tradeoffs and route the request through the agreed process.",
+      "fullExplanation": "Extra work can affect cost, schedule and quality.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Dependencies can make a small change consequential."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Promise delivery.",
+        "Reject it without finding out its value.",
+        "Assess the tradeoffs and route the request through the agreed process.",
+        "Edit the dates only."
+      ]
+    },
+    {
+      "id": "wave-capm-009",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "predictive",
+      "examTags": {
+        "CAPM": "predictive"
+      },
+      "front": "What does a work breakdown structure describe?",
+      "answer": "A hierarchy of deliverables and the work needed to produce them.",
+      "fullExplanation": "It decomposes scope.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "It does not by itself schedule work."
+      }
+    },
+    {
+      "id": "wave-capm-010",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "predictive",
+      "examTags": {
+        "CAPM": "predictive"
+      },
+      "front": "A 3-day task must finish before a 5-day task starts. With no delays, how long does this chain take?",
+      "answer": "8 days.",
+      "fullExplanation": "The finish-to-start relationship makes the durations sequential.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "A resource constraint can delay work even after a dependency is met."
+      }
+    },
+    {
+      "id": "wave-capm-011",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "predictive",
+      "examTags": {
+        "CAPM": "predictive"
+      },
+      "front": "Why compare performance against an approved baseline?",
+      "answer": "It is the authorized performance reference.",
+      "fullExplanation": "The latest forecast can shift without an approved baseline change.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Show the baseline and forecast separately."
+      }
+    },
+    {
+      "id": "wave-capm-012",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "predictive",
+      "examTags": {
+        "CAPM": "predictive"
+      },
+      "front": "A baseline change is approved. What should happen next?",
+      "answer": "Update the affected controlled records and communicate the decision.",
+      "fullExplanation": "Approval needs to reach the plans the team uses.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Retain version history."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Keep the old baseline and tell only the requester.",
+        "Update only personal notes.",
+        "Update the affected controlled records and communicate the decision.",
+        "Implement unrelated requests too."
+      ]
+    },
+    {
+      "id": "wave-capm-013",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "What is a product backlog?",
+      "answer": "An evolving ordered list of work needed for a product.",
+      "fullExplanation": "It changes as the team learns.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "It differs from work selected for one iteration."
+      }
+    },
+    {
+      "id": "wave-capm-014",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "A demo exposes a confusing workflow. What should the team do?",
+      "answer": "Use the feedback to inform backlog decisions.",
+      "fullExplanation": "Showing working results helps test assumptions early.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "A narrow change can be better than restarting the product."
+      }
+    },
+    {
+      "id": "wave-capm-015",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "What is the purpose of a retrospective?",
+      "answer": "Inspect how the team works and choose improvements.",
+      "fullExplanation": "A retrospective focuses on process; a review focuses on results and feedback.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Give an improvement an owner and a check-in."
+      }
+    },
+    {
+      "id": "wave-capm-016",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "A board has twice as much work in review as in development. What should the team examine?",
+      "answer": "Whether review is a bottleneck and whether team members can help clear it.",
+      "fullExplanation": "Starting more work can increase waiting.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Work-in-progress limits make queues visible."
+      }
+    },
+    {
+      "id": "wave-capm-017",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "A valuable but non-urgent feature is requested halfway through an iteration. What is the best response?",
+      "answer": "Capture it in the backlog for prioritization without disrupting the iteration goal.",
+      "fullExplanation": "New input is useful but unmanaged interruption can harm delivery.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Discuss exceptions explicitly when the goal materially changes."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Insert it immediately.",
+        "Capture it in the backlog for prioritization without disrupting the iteration goal.",
+        "Refuse to record it.",
+        "Quietly replace another task."
+      ]
+    },
+    {
+      "id": "wave-capm-018",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "What is a business need compared with a solution?",
+      "answer": "A need describes a problem or opportunity; a solution is one possible response.",
+      "fullExplanation": "Understand the need before committing to an approach.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Better attendance is a need; automated reminders are one possible solution."
+      }
+    },
+    {
+      "id": "wave-capm-019",
+      "level": 1,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "What do acceptance criteria accomplish?",
+      "answer": "They make expectations checkable.",
+      "fullExplanation": "Observable criteria support consistent acceptance decisions.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Replace vague adjectives with agreed tests or outcomes."
+      }
+    },
+    {
+      "id": "wave-capm-020",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "Two user groups describe their supposedly identical workflow differently. What should the analyst do?",
+      "answer": "Map or observe the workflows and validate the differences with both groups.",
+      "fullExplanation": "Workarounds and handoffs can differ despite common instructions.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Compare what people say with what they do."
+      }
+    },
+    {
+      "id": "wave-capm-021",
+      "level": 2,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "What can requirements traceability show?",
+      "answer": "How a requirement connects to its source, implementation and verification.",
+      "fullExplanation": "Traceability exposes gaps and change impacts.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Stable requirement IDs preserve links across revisions."
+      }
+    },
+    {
+      "id": "wave-capm-022",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "How should an analyst improve a requirement saying the form must be easy to use?",
+      "answer": "Identify intended users and tasks, then agree on observable evidence of usability.",
+      "fullExplanation": "A subjective statement is hard to verify.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Use an agreed task completion target where appropriate."
+      }
+    },
+    {
+      "id": "wave-capm-023",
+      "level": 3,
+      "format": "flashcard",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "How do requirement verification and validation differ?",
+      "answer": "Verification checks requirement quality; validation checks that it reflects the need.",
+      "fullExplanation": "A clear requirement can still ask for the wrong result.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Use peer review for clarity and stakeholder evidence for need."
+      }
+    },
+    {
+      "id": "wave-capm-024",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": false,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "A stakeholder requests a blue dashboard without an explanation. What comes first?",
+      "answer": "Clarify its purpose and any brand or accessibility constraint.",
+      "fullExplanation": "It could be a real constraint or a preference.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Record the source and acceptance check if it is mandatory."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Reject the request on principle.",
+        "Build it immediately.",
+        "Clarify its purpose and any brand or accessibility constraint.",
+        "Make it mandatory without review."
+      ]
+    },
+    {
+      "id": "wave-capm-025",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "Users accepted the product, but no team owns post-release support. What is the best step?",
+      "answer": "Confirm operational ownership and handover with the relevant stakeholders.",
+      "fullExplanation": "Acceptance does not assign ongoing responsibility.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Include contacts, open issues and escalation routes."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Assign the last developer automatically.",
+        "Confirm operational ownership and handover with the relevant stakeholders.",
+        "Delete unresolved issues.",
+        "Refer every ticket to the sponsor."
+      ]
+    },
+    {
+      "id": "wave-capm-026",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "A previously identified dependency has failed and now blocks work. What should happen?",
+      "answer": "Log and assess the issue, assign an owner and agree next steps.",
+      "fullExplanation": "The event is no longer uncertain.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Link the original risk record if useful."
+      },
+      "correctIndex": 0,
+      "choices": [
+        "Log and assess the issue, assign an owner and agree next steps.",
+        "Leave it as a risk only.",
+        "Treat it as an assumption.",
+        "Wait for project closure."
+      ]
+    },
+    {
+      "id": "wave-capm-027",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "fundamentals",
+      "examTags": {
+        "CAPM": "fundamentals"
+      },
+      "front": "A dashboard shows 90% of tasks complete, but the remaining tasks control release. What should be reported?",
+      "answer": "The release constraint and forecast alongside the completion metric.",
+      "fullExplanation": "Task counts can conceal schedule-critical work.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Pair status with needed decisions."
+      },
+      "correctIndex": 3,
+      "choices": [
+        "Report green based only on the count.",
+        "Hide the blockers.",
+        "Mark the blocked tasks complete.",
+        "The release constraint and forecast alongside the completion metric."
+      ]
+    },
+    {
+      "id": "wave-capm-028",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "predictive",
+      "examTags": {
+        "CAPM": "predictive"
+      },
+      "front": "A takes 2 days. Parallel branches B and C follow A and take 5 and 3 days. D follows both and takes 4 days. Earliest finish?",
+      "answer": "11 days.",
+      "fullExplanation": "A–B–D takes 11 days, longer than A–C–D at 9.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "A merge waits for the last required predecessor."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "9 days.",
+        "12 days.",
+        "11 days.",
+        "14 days."
+      ]
+    },
+    {
+      "id": "wave-capm-029",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "At an iteration review, users cannot complete a key task. What next?",
+      "answer": "Adapt backlog priorities based on what was observed.",
+      "fullExplanation": "Reviews inspect results and surface needed changes.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Clarify whether the issue is usability, unfinished functionality, or the underlying need."
+      },
+      "correctIndex": 1,
+      "choices": [
+        "Hide the feedback until release.",
+        "Adapt backlog priorities based on what was observed.",
+        "Ask users to accept it unchanged.",
+        "Add unrelated features."
+      ]
+    },
+    {
+      "id": "wave-capm-030",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "agile",
+      "examTags": {
+        "CAPM": "agile"
+      },
+      "front": "Six items are waiting in testing while a developer is free. What best improves flow?",
+      "answer": "Help move existing work through testing before starting more.",
+      "fullExplanation": "More starts can lengthen queues.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Measure waiting time as well as completion."
+      },
+      "correctIndex": 0,
+      "choices": [
+        "Help move existing work through testing before starting more.",
+        "Raise the work-in-progress limit automatically.",
+        "Stop tracking queues.",
+        "Start two new items."
+      ]
+    },
+    {
+      "id": "wave-capm-031",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "Two departments want conflicting approval steps in one companywide workflow. What should the analyst do?",
+      "answer": "Clarify the tradeoffs and facilitate a decision with authorized stakeholders.",
+      "fullExplanation": "The analyst documents the agreed requirement instead of assuming authority.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Record any approved exceptions and reasons."
+      },
+      "correctIndex": 3,
+      "choices": [
+        "Choose the first request submitted.",
+        "Build both without review.",
+        "Follow the longest specification.",
+        "Clarify the tradeoffs and facilitate a decision with authorized stakeholders."
+      ]
+    },
+    {
+      "id": "wave-capm-032",
+      "level": 4,
+      "format": "single-best-answer",
+      "mockOnly": true,
+      "module": "analysis",
+      "examTags": {
+        "CAPM": "analysis"
+      },
+      "front": "A high-priority requirement lacks a verification test as release approaches. What should happen?",
+      "answer": "Raise the gap and agree on acceptance criteria and verification evidence.",
+      "fullExplanation": "Traceability is useful only if gaps are addressed.",
+      "learnMore": {
+        "sourceTitle": "PMI CAPM Exam Content Outline (scope)",
+        "sourceUrl": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/capm-exam-content-outline-english.pdf",
+        "note": "Link acceptable evidence before declaring verification complete."
+      },
+      "correctIndex": 2,
+      "choices": [
+        "Mark it verified because it is important.",
+        "Remove it from the matrix.",
+        "Raise the gap and agree on acceptance criteria and verification evidence.",
+        "Investigate only after release."
+      ]
+    }
+  ]
+}

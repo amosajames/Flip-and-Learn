@@ -1,0 +1,1127 @@
+{
+  "key": "ACT",
+  "blueprint": {
+    "issuer": "ACT Education Corp.",
+    "outline": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/act-exam-sections-and-structure.html",
+    "domains": {
+      "english": [
+        "English",
+        1
+      ],
+      "math": [
+        "Math",
+        1
+      ],
+      "reading": [
+        "Reading",
+        1
+      ],
+      "science": [
+        "Science (optional)",
+        1
+      ]
+    }
+  },
+  "cards": [
+    {
+      "id": "adm-act-english-01",
+      "level": 1,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "The stack of rehearsal schedules [were] beside the piano. Which replacement makes the sentence grammatical?",
+      "choices": [
+        "are",
+        "have been",
+        "was",
+        "were"
+      ],
+      "correctIndex": 2,
+      "answer": "was",
+      "fullExplanation": "The subject is the singular noun stack, not the plural noun schedules inside the prepositional phrase. The singular past-tense verb was agrees with stack.",
+      "learnMore": {
+        "note": "For agreement questions, temporarily cross out an intervening of phrase to reveal the subject and verb.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-02",
+      "level": 1,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "The storm ended [the] crew reopened the trail. Which replacement creates two complete sentences with a clear boundary?",
+      "choices": [
+        "The storm ended; and the crew reopened the trail.",
+        "The storm ended. The crew reopened the trail.",
+        "The storm ended, the crew reopened the trail.",
+        "The storm ended the crew reopened the trail."
+      ],
+      "correctIndex": 1,
+      "answer": "The storm ended. The crew reopened the trail.",
+      "fullExplanation": "Both parts can stand as sentences. A period and capital letter give exactly the two complete sentences requested. A comma alone creates a splice.",
+      "learnMore": {
+        "note": "Mark the finite verb in each clause before deciding whether punctuation must separate two full sentences.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-03",
+      "level": 2,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "The archivist wrapped the letters in tissue [for the purpose of preventing] tears. Which replacement is most concise without changing the meaning?",
+      "choices": [
+        "to prevent",
+        "because of the prevention of",
+        "for preventing in advance",
+        "so as to be able to prevent"
+      ],
+      "correctIndex": 0,
+      "answer": "to prevent",
+      "fullExplanation": "To prevent states the purpose in two words and preserves the meaning. The alternatives are wordier or less idiomatic.",
+      "learnMore": {
+        "note": "Shortening is useful only if it preserves the original action, actor, and logical relationship.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-04",
+      "level": 2,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "Like the doors of the old barn, [the new shed is painted blue]. Which revision makes the comparison parallel?",
+      "choices": [
+        "the builder chose blue paint for the shed.",
+        "the doors of the new shed are painted blue.",
+        "blue paint covers the new shed.",
+        "the new shed is painted blue."
+      ],
+      "correctIndex": 1,
+      "answer": "the doors of the new shed are painted blue.",
+      "fullExplanation": "The opening compares something with the old barn's doors. Matching that phrase with the new shed's doors gives a door-to-door comparison.",
+      "learnMore": {
+        "note": "Ask what two nouns are being compared after like or unlike; make sure they are the same kind of thing.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-05",
+      "level": 3,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "The orchard opened to visitors in April. [____], the trees did not produce ripe fruit until late summer. Which transition best shows the contrast?",
+      "choices": [
+        "Therefore",
+        "However",
+        "For example",
+        "Similarly"
+      ],
+      "correctIndex": 1,
+      "answer": "However",
+      "fullExplanation": "Visitors could enter long before there was ripe fruit. However marks the contrast between opening the orchard and the later harvest; no causal relationship is given.",
+      "learnMore": {
+        "note": "Replace a candidate transition with a plain word such as but, so, or also to test the logical connection.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-06",
+      "level": 3,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "A profile of a bicycle repair shop argues that its Saturday classes help beginners become independent. Which detail most directly supports the argument?",
+      "choices": [
+        "The shop's sign was repainted last summer.",
+        "The owner collects vintage racing posters.",
+        "After the class, beginners can fix a flat tire without help.",
+        "The Saturday class starts before the shop opens."
+      ],
+      "correctIndex": 2,
+      "answer": "After the class, beginners can fix a flat tire without help.",
+      "fullExplanation": "Fixing a flat without help shows independence, the exact outcome the writer argues for. The other details may be true but do not support the stated claim.",
+      "learnMore": {
+        "note": "For relevance questions, underline both the topic and the precise claim; evidence must support both.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-07",
+      "level": 4,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "Paragraph: [1] The museum's loading dock looked too narrow for the new sculpture. [2] A crew rolled the wooden crate inside on its edge. [3] Once in the gallery, workers lowered the crate flat and opened it. Where should this sentence go? 'A tape measure confirmed that the crate would fit only if turned sideways.'",
+      "choices": [
+        "After sentence 1",
+        "After sentence 3",
+        "After sentence 2",
+        "Before sentence 1"
+      ],
+      "correctIndex": 0,
+      "answer": "After sentence 1",
+      "fullExplanation": "The measurement addresses the problem in sentence 1 and explains why the crew took the action in sentence 2. After sentence 2 the explanation would interrupt the movement into the gallery.",
+      "learnMore": {
+        "note": "For placement, check how the new sentence connects backward and gives the reader a reason for the next sentence.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-08",
+      "level": 4,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": false,
+      "front": "The editor wrote: 'Catching the sun, [the photographer noticed the colored glass].' Which revision makes clear that the glass caught the sunlight?",
+      "choices": [
+        "the colored glass caught the photographer's eye.",
+        "the photographer's camera recorded the colored glass.",
+        "the photographer stopped to inspect the colored glass.",
+        "the street became brighter beside the colored glass."
+      ],
+      "correctIndex": 0,
+      "answer": "the colored glass caught the photographer's eye.",
+      "fullExplanation": "The introductory modifier describes the subject that follows immediately. Only the colored glass is the following subject in the correct revision.",
+      "learnMore": {
+        "note": "In modifier questions, ask who or what performs the opening action; place that noun right after the introductory phrase.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-09",
+      "level": 4,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": true,
+      "front": "The evening show had one lighting operator [yet, every cue] arrived on time. Which replacement is conventionally punctuated? ",
+      "choices": [
+        ", yet, every cue",
+        "yet, every cue",
+        "; yet, every cue",
+        ", yet every cue"
+      ],
+      "correctIndex": 3,
+      "answer": ", yet every cue",
+      "fullExplanation": "Both sides are independent clauses linked by yet. A single comma belongs before the coordinating conjunction, not between it and the subject every cue.",
+      "learnMore": {
+        "note": "Two clauses joined by a coordinating conjunction typically take a comma before the conjunction.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-10",
+      "level": 4,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": true,
+      "front": "A community article opens: 'Nothing in the park explained why the largest field was fenced off.' Which final sentence best returns to the opening and reflects the subsequent discovery that the field is a youth pollinator project?",
+      "choices": [
+        "More volunteers are generally helpful in a city.",
+        "Some parks have fences along their outer edges.",
+        "I prefer the playground on the opposite side of the road.",
+        "By summer, the once-mysterious fence framed a meadow planted by local students."
+      ],
+      "correctIndex": 3,
+      "answer": "By summer, the once-mysterious fence framed a meadow planted by local students.",
+      "fullExplanation": "The ending resolves the opening mystery and names the students' work. The remaining choices either generalize or change the subject.",
+      "learnMore": {
+        "note": "A concluding sentence can echo an opening image while adding what the reader now understands.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-english-11",
+      "level": 4,
+      "format": "mcq",
+      "module": "english",
+      "examTags": {
+        "ACT": "english"
+      },
+      "mockOnly": true,
+      "front": "Which revision most clearly makes the two steps parallel? 'Volunteers are responsible for setting up the microphones and [that each stand is tightened].'",
+      "choices": [
+        "tightening each stand",
+        "that each stand is tightened",
+        "the tightened stands",
+        "each stand was tightened"
+      ],
+      "correctIndex": 0,
+      "answer": "tightening each stand",
+      "fullExplanation": "Responsible for introduces two matching gerund phrases: setting up and tightening. The original mixes a gerund phrase with a clause.",
+      "learnMore": {
+        "note": "To test parallel structure, repeat the lead-in before each item and see whether both resulting phrases follow the same pattern.",
+        "sourceTitle": "ACT English test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-english-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-01",
+      "level": 1,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "Solve 5x − 9 = 26.",
+      "choices": [
+        "7",
+        "3.4",
+        "5",
+        "17"
+      ],
+      "correctIndex": 0,
+      "answer": "7",
+      "fullExplanation": "Add 9 to each side to obtain 5x = 35, then divide both sides by 5. Substitution gives 5(7) − 9 = 26.",
+      "learnMore": {
+        "note": "Undo addition and subtraction before undoing the multiplication applied to the variable.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-02",
+      "level": 1,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "A jacket originally costs $80 and is discounted 15%. What is the sale price before tax?",
+      "choices": [
+        "$72",
+        "$12",
+        "$68",
+        "$65"
+      ],
+      "correctIndex": 2,
+      "answer": "$68",
+      "fullExplanation": "The discount is 0.15 × $80 = $12. Subtract it from $80 to get $68.",
+      "learnMore": {
+        "note": "A 15% decrease means the new price is 85% of the original, so 0.85 × 80 gives the same result directly.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-03",
+      "level": 2,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "What is the slope of the line through (−2, 5) and (4, −7)?",
+      "choices": [
+        "−12",
+        "2",
+        "−1/2",
+        "−2"
+      ],
+      "correctIndex": 3,
+      "answer": "−2",
+      "fullExplanation": "Subtract y-values and x-values in a consistent order: (−7 − 5)/(4 − (−2)) = −12/6 = −2.",
+      "learnMore": {
+        "note": "A negative slope means the y-value drops as x increases; check that sign against the points.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-04",
+      "level": 2,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "Six scores have a mean of 14. A seventh score of 21 is added. What is the new mean?",
+      "choices": [
+        "15",
+        "14",
+        "17.5",
+        "21"
+      ],
+      "correctIndex": 0,
+      "answer": "15",
+      "fullExplanation": "The original total is 6 × 14 = 84. The new total is 84 + 21 = 105. Divide by 7 to obtain 15.",
+      "learnMore": {
+        "note": "Do not average the old mean and new value equally when the old mean represents multiple values.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-05",
+      "level": 3,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "Tickets cost $12 for adults and $7 for students. A theater sold 66 tickets for $592. How many adult tickets did it sell?",
+      "choices": [
+        "40",
+        "32",
+        "18",
+        "26"
+      ],
+      "correctIndex": 3,
+      "answer": "26",
+      "fullExplanation": "If every sale had been a student ticket, revenue would be 66 × 7 = $462. Actual revenue is $130 more. Each adult ticket adds $5 compared with a student ticket, so 130 ÷ 5 = 26.",
+      "learnMore": {
+        "note": "For two-price problems, an all-cheaper baseline can replace a full system of equations.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-06",
+      "level": 3,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "A right triangle has legs of length 5 and 12. For the acute angle opposite the leg of length 5, what is its cosine?",
+      "choices": [
+        "12/13",
+        "12/5",
+        "5/12",
+        "5/13"
+      ],
+      "correctIndex": 0,
+      "answer": "12/13",
+      "fullExplanation": "The hypotenuse is √(25 + 144) = 13. Cosine is adjacent divided by hypotenuse, so it is 12/13.",
+      "learnMore": {
+        "note": "Always identify the angle before deciding which leg is opposite and which is adjacent.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-07",
+      "level": 4,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "For f(x) = 2(x − 3)² − 8, which x-values satisfy f(x) = 0?",
+      "choices": [
+        "−5 and −1",
+        "1 and 5",
+        "−1 and 5",
+        "−1 and 7"
+      ],
+      "correctIndex": 1,
+      "answer": "1 and 5",
+      "fullExplanation": "Add 8 and divide by 2 to get (x − 3)² = 4. Therefore x − 3 = ±2, giving x = 1 and x = 5.",
+      "learnMore": {
+        "note": "When solving a square equation, take both square roots. The roots lie equally far from x = 3.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-08",
+      "level": 4,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": false,
+      "front": "A bag contains 4 green and 3 orange tokens. Two are drawn without replacement. What is the probability both are green?",
+      "choices": [
+        "2/7",
+        "3/7",
+        "4/7",
+        "16/49"
+      ],
+      "correctIndex": 0,
+      "answer": "2/7",
+      "fullExplanation": "The probability of the first green is 4/7. Once one green is removed, 3 green tokens remain out of 6, so the product is (4/7)(3/6) = 2/7.",
+      "learnMore": {
+        "note": "In without-replacement problems, update both the numerator and denominator after the first draw.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-09",
+      "level": 4,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": true,
+      "front": "A rental service charges $40 plus $0.25 per mile. Another charges $25 plus $0.40 per mile. At how many miles do the plans cost the same?",
+      "choices": [
+        "260",
+        "60",
+        "100",
+        "150"
+      ],
+      "correctIndex": 2,
+      "answer": "100",
+      "fullExplanation": "Set 40 + 0.25m = 25 + 0.40m. Then 15 = 0.15m, so m = 100. Both plans cost $65 then.",
+      "learnMore": {
+        "note": "A higher fixed cost is offset by a lower per-unit price. Dividing the fixed-cost gap by the per-unit gap finds the break-even point.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-10",
+      "level": 4,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": true,
+      "front": "A circle centered at the origin contains the point (6, 8). What is the area of the circle?",
+      "choices": [
+        "10π",
+        "196π",
+        "100π",
+        "14π"
+      ],
+      "correctIndex": 2,
+      "answer": "100π",
+      "fullExplanation": "The radius is the distance from the center to (6, 8): √(36 + 64) = 10. The area is π × 10² = 100π.",
+      "learnMore": {
+        "note": "A point on a circle determines its radius; the squared distance r² can be inserted directly into A = πr².",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-math-11",
+      "level": 4,
+      "format": "mcq",
+      "module": "math",
+      "examTags": {
+        "ACT": "math"
+      },
+      "mockOnly": true,
+      "front": "A spreadsheet lists 12 measurements with mean 25. Later one value is corrected from 18 to 30. What is the corrected mean?",
+      "choices": [
+        "24",
+        "26",
+        "37",
+        "25"
+      ],
+      "correctIndex": 1,
+      "answer": "26",
+      "fullExplanation": "The corrected total increases by 30 − 18 = 12. Dividing that increase by the same 12 measurements raises the mean by 1, to 26.",
+      "learnMore": {
+        "note": "When replacing one value, change the sum by new minus old. The count changes only if a value is added or removed.",
+        "sourceTitle": "ACT Math test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-math-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-01",
+      "level": 1,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'The ferry leaves every hour on weekdays, but on Sundays it leaves only at noon and four. The Sunday timetable makes it possible to replace the ticket machine in the morning.' Which detail does the passage state directly?",
+      "choices": [
+        "The Sunday ferry leaves first at four.",
+        "The ferry runs twice every day.",
+        "The ticket machine is broken every Sunday.",
+        "The ferry runs twice on Sundays."
+      ],
+      "correctIndex": 3,
+      "answer": "The ferry runs twice on Sundays.",
+      "fullExplanation": "Noon and four are the two Sunday departures the passage names. It gives a different weekday schedule and does not say the machine breaks weekly.",
+      "learnMore": {
+        "note": "For detail questions, paraphrase only what the passage states, not a possible explanation you supply.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-02",
+      "level": 1,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'Mina tightened the last screw, then listened. The cabinet door swung closed without its familiar squeak. She returned the screwdriver to the drawer.' How does Mina tell her work succeeded?",
+      "choices": [
+        "The door closes without squeaking.",
+        "The drawer opens quietly.",
+        "The cabinet door stays open.",
+        "The screw falls out."
+      ],
+      "correctIndex": 0,
+      "answer": "The door closes without squeaking.",
+      "fullExplanation": "The passage provides an observable sign: the familiar squeak has disappeared when the door closes.",
+      "learnMore": {
+        "note": "When asked how a character knows something, look for the concrete observation immediately after the action.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-03",
+      "level": 2,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'At first the plaza felt too exposed for lunchtime gatherings. Once young trees grew tall enough to shade the benches, it became the busiest spot in the neighborhood at noon.' What mainly explains the change?",
+      "choices": [
+        "The trees blocked access to the neighborhood.",
+        "The benches were removed.",
+        "The benches became shaded.",
+        "Lunchtime moved to the evening."
+      ],
+      "correctIndex": 2,
+      "answer": "The benches became shaded.",
+      "fullExplanation": "The passage connects the change in popularity to shade appearing when the trees grew. It describes no shift in access or schedules.",
+      "learnMore": {
+        "note": "When a passage uses once or after, separate the sequence from any expressly suggested cause.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-04",
+      "level": 2,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'The class called the tiny stage a constraint. But allowing only three props forced the actors to use every prop creatively, and the scene grew clearer.' What does constraint most nearly mean?",
+      "choices": [
+        "Reward",
+        "Witness",
+        "Rehearsal",
+        "Limit"
+      ],
+      "correctIndex": 3,
+      "answer": "Limit",
+      "fullExplanation": "Constraint describes the limitation of a tiny stage and the three-prop rule, not an outcome or a person.",
+      "learnMore": {
+        "note": "Cover the word and substitute each candidate. A correct paraphrase should preserve the next sentence's logic.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-05",
+      "level": 3,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'The potter first shows visitors a crooked bowl. Only afterward does she show a smooth one, explaining how both came from the same lump of clay. She keeps the crooked bowl next to her wheel.' What is the most supported inference?",
+      "choices": [
+        "The potter rejects all smooth objects.",
+        "The imperfect bowl helps demonstrate how skills develop.",
+        "The smooth bowl is made from a different material.",
+        "Visitors are forbidden to handle both bowls."
+      ],
+      "correctIndex": 1,
+      "answer": "The imperfect bowl helps demonstrate how skills develop.",
+      "fullExplanation": "The demonstration leads with the imperfect bowl and contrasts it with a later, smooth result. Keeping it visible supports its continuing instructional role.",
+      "learnMore": {
+        "note": "Choose the modest inference supported by more than one detail, not a dramatic claim that needs invented facts.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-06",
+      "level": 3,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'A library report lists 420 checkouts in May and 510 in June. The director notes that June had four extra open days, so the increase alone does not show each open day was busier.' What distinction is the director making?",
+      "choices": [
+        "The report proves June had the same daily traffic.",
+        "Total checkouts differ from checkouts per open day.",
+        "June had fewer checkouts than May.",
+        "The report only counts electronic books."
+      ],
+      "correctIndex": 1,
+      "answer": "Total checkouts differ from checkouts per open day.",
+      "fullExplanation": "Total use can rise when the library is open more days. To compare average daily use, divide the total by open days for each month.",
+      "learnMore": {
+        "note": "Words such as total and rate often have different denominators. Be cautious when an author compares them.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-07",
+      "level": 4,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage A: 'A city map should show every footpath so that a traveler can choose an unfamiliar route.' Passage B: 'A city map should omit minor paths when their labels would hide key crossings.' On what underlying point would both authors likely agree?",
+      "choices": [
+        "Every unlabeled path should be closed.",
+        "How a map presents paths affects its usefulness for navigation.",
+        "The writers agree on including every possible path.",
+        "City maps should never show river crossings."
+      ],
+      "correctIndex": 1,
+      "answer": "How a map presents paths affects its usefulness for navigation.",
+      "fullExplanation": "Both link representation choices to how well a traveler can navigate. They disagree about which representation works best.",
+      "learnMore": {
+        "note": "For paired passages, separate an agreed objective from opposing recommendations about how to meet it.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-08",
+      "level": 4,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": false,
+      "front": "Passage: 'The exhibit labels once made the painted fragments look like unfinished works. After curators moved them, visitors could see that each faced a hidden wall in its original building. Their rough edges, therefore, mattered more to the builders than an unseen stretch of color.' What work does the last sentence mainly do?",
+      "choices": [
+        "It introduces a new artist who painted the fragments.",
+        "It interprets the evidence about where the painted fragments were installed.",
+        "It describes the visitors' procedure for moving the labels.",
+        "It establishes the price of the original paintings."
+      ],
+      "correctIndex": 1,
+      "answer": "It interprets the evidence about where the painted fragments were installed.",
+      "fullExplanation": "The move supplied evidence about the overlooked surfaces. The last sentence uses that evidence to explain why finish quality differed across areas.",
+      "learnMore": {
+        "note": "Questions about function ask what a sentence does in the argument, not simply which topic it mentions.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-09",
+      "level": 4,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": true,
+      "front": "Passage: 'I had come to record the creek at first light. On the recording, though, the loudest sound was a bus braking two streets away. I left the clip untouched; a town is not separate from the water that runs through it.' What is the author's reason for keeping the bus sound?",
+      "choices": [
+        "The author no longer cares about natural sounds.",
+        "The editing software could not remove it.",
+        "The bus was traveling through the creek.",
+        "It conveys the relationship between the creek and the surrounding town."
+      ],
+      "correctIndex": 3,
+      "answer": "It conveys the relationship between the creek and the surrounding town.",
+      "fullExplanation": "The final justification sees the town and creek as connected, so the accidental sound belongs in the record. The other readings add details not stated.",
+      "learnMore": {
+        "note": "When a narrator explains a choice immediately after making it, use the explanation to test alternatives.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-10",
+      "level": 4,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": true,
+      "front": "Passage: 'The grant counted volunteers by their first shift. Rina, who came every week, counted once. The coordinator later counted each completed shift to estimate how much work volunteers had done.' Why did the coordinator change what was counted?",
+      "choices": [
+        "Completed shifts and unique people always give the same number.",
+        "Rina could not attend another shift.",
+        "The second count measures activity rather than unique people.",
+        "The grant prohibited counting new volunteers."
+      ],
+      "correctIndex": 2,
+      "answer": "The second count measures activity rather than unique people.",
+      "fullExplanation": "Counting each shift represents repeated work; counting the first shift only represents distinct people. Rina illustrates the difference.",
+      "learnMore": {
+        "note": "Identify the unit being counted before deciding what a statistic is a measure of.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-reading-11",
+      "level": 4,
+      "format": "mcq",
+      "module": "reading",
+      "examTags": {
+        "ACT": "reading"
+      },
+      "mockOnly": true,
+      "front": "Passage: 'The designer praised the first prototype for being easy to carry. She nevertheless rebuilt its hinge because the lid snapped shut whenever the case tipped.' Which statement best reflects the designer's evaluation?",
+      "choices": [
+        "She found the hinge reliable.",
+        "She considered the entire case a failure.",
+        "She rebuilt it to make it heavier.",
+        "One feature was useful, but another needed improvement."
+      ],
+      "correctIndex": 3,
+      "answer": "One feature was useful, but another needed improvement.",
+      "fullExplanation": "Ease of carrying is an explicit strength. The lid problem is a specific flaw. Nevertheless qualifies the praise; it does not erase it.",
+      "learnMore": {
+        "note": "Track contrasting language to preserve a writer's balanced judgment rather than choosing an extreme option.",
+        "sourceTitle": "ACT Reading test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-reading-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-01",
+      "level": 1,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. A sensor logged temperature readings: 8 a.m., 16°C; 9 a.m., 18°C; 10 a.m., 21°C; 11 a.m., 19°C. When was the highest reading?",
+      "choices": [
+        "10 a.m.",
+        "11 a.m.",
+        "9 a.m.",
+        "8 a.m."
+      ],
+      "correctIndex": 0,
+      "answer": "10 a.m.",
+      "fullExplanation": "Twenty-one degrees is the largest of the four recorded temperatures, and it occurs at 10 a.m.",
+      "learnMore": {
+        "note": "Label the units and scan the measured values, not the order in which observations were recorded.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-02",
+      "level": 1,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. Two identical cups are filled with 200 mL of water at the same starting temperature. One cup is covered, the other is uncovered. What variable is deliberately changed?",
+      "choices": [
+        "Cup size",
+        "Starting temperature",
+        "Initial water volume",
+        "Whether the cup is covered"
+      ],
+      "correctIndex": 3,
+      "answer": "Whether the cup is covered",
+      "fullExplanation": "The cover is the only described difference. Water volume, starting temperature, and cup type are held constant.",
+      "learnMore": {
+        "note": "The independent variable is what the experimenter changes on purpose; the dependent variable is what is measured.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-03",
+      "level": 2,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. A rolling cart travels 2.0 m in Trial A, 3.5 m in Trial B, and 5.0 m in Trial C. By how many meters does distance increase from Trial A to Trial C?",
+      "choices": [
+        "3.0 m",
+        "7.0 m",
+        "5.0 m",
+        "1.5 m"
+      ],
+      "correctIndex": 0,
+      "answer": "3.0 m",
+      "fullExplanation": "Subtract the initial trial's 2.0 m from the final trial's 5.0 m. The difference is 3.0 m.",
+      "learnMore": {
+        "note": "When a question asks how much a measurement changed, report final minus initial rather than the final measurement.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-04",
+      "level": 2,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. A student compares how quickly ice melts on wood and metal. The metal slab starts at a higher temperature than the wood. What revision best isolates the effect of material?",
+      "choices": [
+        "Use the same stopwatch but keep slab temperatures different.",
+        "Give the metal slab a larger ice cube.",
+        "Bring both slabs to the same starting temperature before testing.",
+        "Compare more types of metal at different temperatures."
+      ],
+      "correctIndex": 2,
+      "answer": "Bring both slabs to the same starting temperature before testing.",
+      "fullExplanation": "Starting temperature could independently change melting rate. Equalizing temperature makes it easier to attribute any remaining difference to material.",
+      "learnMore": {
+        "note": "To improve an experiment, change the suspected cause while holding competing causes constant.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-05",
+      "level": 3,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. A filter's flow rates at pressures of 10, 20, and 30 units are 2, 4, and 6 liters per minute. If the observed linear pattern continues, what rate is predicted at 40 units?",
+      "choices": [
+        "12 liters per minute",
+        "6 liters per minute",
+        "8 liters per minute",
+        "10 liters per minute"
+      ],
+      "correctIndex": 2,
+      "answer": "8 liters per minute",
+      "fullExplanation": "Every 10 units of pressure adds 2 liters per minute in the observations. Adding one more equal interval gives 6 + 2 = 8.",
+      "learnMore": {
+        "note": "Predictions outside the measured range are extrapolations. They depend on the assumption that the pattern continues.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-06",
+      "level": 3,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. Model A predicts that shaking a container makes its particles settle faster. Model B predicts shaking slows settling. Equal samples settle in 12 minutes when shaken and 7 minutes when untouched. Which model fits the result?",
+      "choices": [
+        "Neither model",
+        "Both models",
+        "Model B only",
+        "Model A only"
+      ],
+      "correctIndex": 2,
+      "answer": "Model B only",
+      "fullExplanation": "The shaken sample took 5 minutes longer to settle, matching Model B's prediction that shaking slows the process.",
+      "learnMore": {
+        "note": "Make each model's prediction explicit before comparing it with data; consistency is not proof that a model is universally correct.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-07",
+      "level": 4,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. Under identical conditions, sensors X and Y read 22, 23, 22 and 19, 19, 19, respectively. A trusted reference reads 22. Which conclusion best describes the readings?",
+      "choices": [
+        "Neither device differs in consistency or closeness.",
+        "Y is more consistent, but X is closer to the reference.",
+        "X is more consistent and closer to the reference.",
+        "Y is more consistent and closer to the reference."
+      ],
+      "correctIndex": 1,
+      "answer": "Y is more consistent, but X is closer to the reference.",
+      "fullExplanation": "Y has zero spread, compared with a one-unit spread for X. All X results are within one unit of 22, while each Y result is three units away.",
+      "learnMore": {
+        "note": "Precision is closeness among repeated measurements. Accuracy is closeness to a trusted value; a device may have one without the other.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-08",
+      "level": 4,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": false,
+      "front": "Optional science. A short study assigns windows with afternoon shade to a new coating and sunny windows to the old coating. The coated shaded rooms stay cooler. Which limitation most directly prevents attributing the result to coating?",
+      "choices": [
+        "Two different coatings were compared.",
+        "Temperature was measured in both rooms.",
+        "Sun exposure differs systematically between the groups.",
+        "The new coating was tested first in the description."
+      ],
+      "correctIndex": 2,
+      "answer": "Sun exposure differs systematically between the groups.",
+      "fullExplanation": "Coating and shade always vary together, so the observed cooling may come from either. A test comparing coatings under the same exposure would help separate them.",
+      "learnMore": {
+        "note": "When a condition tracks the treatment group exactly, it is a potential confounder, not merely extra noise.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-09",
+      "level": 4,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": true,
+      "front": "Optional science. Two gas-pressure readings are taken per temperature: at 20°C, 102 and 104 kPa; at 30°C, 106 and 108 kPa; at 40°C, 110 and 112 kPa. What is the increase in mean pressure from 20°C to 40°C?",
+      "choices": [
+        "10 kPa",
+        "6 kPa",
+        "4 kPa",
+        "8 kPa"
+      ],
+      "correctIndex": 3,
+      "answer": "8 kPa",
+      "fullExplanation": "The mean is 103 kPa at 20°C and 111 kPa at 40°C. Subtracting gives 8 kPa.",
+      "learnMore": {
+        "note": "When conditions have repeated readings, take each condition's mean before comparing the conditions.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-10",
+      "level": 4,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": true,
+      "front": "Optional science. A ramp experiment finds that carts starting at marks 1, 2, 3, and 4 stop 25, 48, 72, and 73 cm from the bottom. Which inference is best supported?",
+      "choices": [
+        "The data prove every higher mark will produce exactly 73 cm.",
+        "The cart traveled backward from mark 4.",
+        "From mark 3 to mark 4, distance increased much less than in earlier steps.",
+        "Each higher mark doubled the distance."
+      ],
+      "correctIndex": 2,
+      "answer": "From mark 3 to mark 4, distance increased much less than in earlier steps.",
+      "fullExplanation": "The first increases were 23 and 24 cm, but the last was only 1 cm. These measurements do not justify a universal prediction beyond the tested marks.",
+      "learnMore": {
+        "note": "Inspect the changes across intervals rather than assuming a trend stays constant.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    },
+    {
+      "id": "adm-act-science-11",
+      "level": 4,
+      "format": "mcq",
+      "module": "science",
+      "examTags": {
+        "ACT": "science"
+      },
+      "mockOnly": true,
+      "front": "Optional science. A student claims lamp A dries paper faster than lamp B. The damp samples under A initially weigh 12 g each, while those under B weigh 18 g each. Which comparison would better evaluate the claim?",
+      "choices": [
+        "Compare drying times for samples of identical starting mass and dimensions under both lamps.",
+        "Compare whether the lamps look equally bright instead of measuring drying time.",
+        "Record only the final mass under lamp A.",
+        "Increase the starting masses under lamp B further."
+      ],
+      "correctIndex": 0,
+      "answer": "Compare drying times for samples of identical starting mass and dimensions under both lamps.",
+      "fullExplanation": "If sample size differs, differences in drying can come from size rather than lamp. Matching mass and dimensions before timing makes lamp type the intended difference.",
+      "learnMore": {
+        "note": "Fair tests standardize initial conditions and measure the outcome relevant to the claim.",
+        "sourceTitle": "ACT Science test description (official scope)",
+        "sourceUrl": "https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/description-of-science-test.html"
+      }
+    }
+  ]
+}
