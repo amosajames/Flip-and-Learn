@@ -1,0 +1,15 @@
+Flip & Learn Exam Hub: prerecorded narration
+
+The narrator is synthetic. Audio was generated before release using the
+Kokoro-82M v1.0 English (British) voice bm_george. It does not impersonate
+or imply participation by any person. The site contains MP3 recordings
+and playback code, not model weights, voice embeddings or the renderer.
+Reading is optional; nothing plays automatically. Timed multiple-choice
+practice reveals answer explanations only after scoring.
+
+Model and voice reference:
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+Open-weight model license: Apache 2.0 (see model card).
+Offline inference tool used at build time:
+https://github.com/thewh1teagle/kokoro-onnx
