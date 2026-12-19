@@ -1,0 +1,22 @@
+FLIP & LEARN — NARRATOR RESPONSIVENESS PATCH
+
+Unzip and upload these three files together to the root of the Flip-and-Learn
+repository (main branch). Replace the existing exam-hub-narrator.js:
+  exam-hub-narrator.js
+  exam-hub-narrator-worker.js
+  exam-hub-voice-grade5.mp3
+Do not upload the ZIP. No HTML needs replacing. Leave the existing
+kokoro-1.2.1.web.js in place.
+
+After Pages finishes publishing, reopen School Practice in a fresh Safari
+private tab to avoid using the old script. Grade 5 Math opens by default.
+Read question aloud uses the approved recording on Avery's cord question
+without downloading the model. Next card and Read this screen test the
+background narrator on other text. Try Stop while it is loading and check
+that grades, subjects, and questions remain responsive.
+
+Other text still needs the model on the first use. It now runs in a separate
+browser thread. The page offers a clearly labelled, optional device voice
+if the British voice fails to load. The British voice never silently
+switches to a device voice. Audio logic was tested with simulated browser
+components; real live Chrome/Safari playback still needs a post-upload test.

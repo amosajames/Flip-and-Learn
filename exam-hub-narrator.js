@@ -1,8 +1,8 @@
 (() => {
   'use strict';
-  const MODEL = 'onnx-community/Kokoro-82M-v1.0-ONNX';
-  const VOICE = 'bm_george';
-  let model, context, active, node, run = 0, rate = .92, pending = Promise.resolve(), lastFocus = null;
+  const workerURL=new URL('./exam-hub-narrator-worker.js?v=2',document.currentScript.src);
+  const clipURL=new URL('./exam-hub-voice-grade5.mp3',document.currentScript.src);
+  let context, active, node, worker, request, seq=0, run=0, rate=.92, lastFocus=null, clip, spoken=false;
   const element = (tag, text) => {
     const e = document.createElement(tag);
     if (text) e.textContent = text;
@@ -32,63 +32,106 @@
       return out;
     });
   }
+  function retireWorker() {
+    if(worker){worker.terminate();worker=null;}
+    if(request){const r=request;request=null;clearTimeout(r.timeout);clearTimeout(r.limit);r.reject(Error('Narration ended'));}
+  }
   function stop(message='Reading stopped.') {
     run++;
-    if (node) { try {node.stop();} catch {} node=null; }
+    if (request) retireWorker();
+    if (node) {try{node.stop();}catch{} node=null;}
+    if (clip) {clip.pause();clip=null;}
+    if (spoken) {spoken=false;window.speechSynthesis?.cancel();}
     if(active){active.halt.disabled=true;active.status.textContent=message;active=null;}
   }
-  function loadModel(token, ui) {
-    if(!model) {
-      model = import('./kokoro-1.2.1.web.js').then(({KokoroTTS}) =>
-        KokoroTTS.from_pretrained(MODEL,{dtype:'q8',device:'wasm',progress_callback:item=>{
-          if(run===token && Number.isFinite(item.progress) && item.file?.endsWith('.onnx'))
-            ui.status.textContent='Downloading the narrator: '+Math.floor(item.progress)+'%.';
-        }})
-      ).catch(err=>{model=null;throw err;});
-    }
-    return model;
+  function render(text,ui) {
+    return new Promise((resolve,reject)=>{
+      if(!worker) {
+        try{worker=new Worker(workerURL,{type:'module'});}catch(error){reject(error);return;}
+        worker.onmessage=({data})=>{
+          if(!request || request.id!==data?.id)return;
+          if(Number.isFinite(data.progress)){
+            if(data.progress>(request.progress??-1)){request.progress=data.progress;clearTimeout(request.timeout);request.timeout=setTimeout(retireWorker,30000);}
+            request.ui.status.textContent='Downloading the voice: '+data.progress+'%. You can keep studying.';
+            return;
+          }
+          const r=request;request=null;clearTimeout(r.timeout);clearTimeout(r.limit);
+          if(data.failed || !data.audio?.length || !data.sampleRate){r.reject(Error('No narration'));return;}
+          r.resolve(data);
+        };
+        worker.onerror=()=>retireWorker();
+        worker.onmessageerror=()=>retireWorker();
+      }
+      const id=++seq;
+      const timeout=setTimeout(retireWorker,30000),limit=setTimeout(retireWorker,90000);
+      request={id,ui,resolve,reject,timeout,limit};
+      try{worker.postMessage({id,text,speed:rate});}catch{retireWorker();}
+    });
   }
-  async function start(ui, parts) {
-    const queue=chunks(parts);
+  function recordedCard(parts) {
+    const lines=parts.filter(Boolean);
+    return lines.length===5 && lines[0]==='Avery has 8.40 meters of cord and uses 3.75 meters. How much cord remains?' &&
+      lines.slice(1).join('|')==='Choice A. 4.75 m|Choice B. 4.65 m|Choice C. 5.35 m|Choice D. 12.15 m';
+  }
+  async function start(ui,parts) {
     stop();
+    ui.fallback.hidden=true;
+    const queue=chunks(parts);
     if(!queue.length){ui.status.textContent='There’s no visible text to read here.';return;}
-    const token=++run;
-    active=ui;ui.halt.disabled=false;
-    const AudioContextClass=window.AudioContext||window.webkitAudioContext;
+    const token=++run;active=ui;ui.halt.disabled=false;
     try {
+      if(recordedCard(parts)){
+        const recording=new Audio(clipURL);clip=recording;
+        recording.playbackRate=rate/.92;
+        recording.onended=()=>{if(run===token)stop('Finished reading.');};
+        recording.onerror=()=>{if(run===token)unavailable(ui,parts);};
+        await recording.play();
+        if(run===token)ui.status.textContent='Reading question and choices.';
+        return;
+      }
+      const AudioContextClass=window.AudioContext||window.webkitAudioContext;
       if(!AudioContextClass) throw Error('Web Audio unavailable');
       if(!context || context.state==='closed') context=new AudioContextClass();
-      // Start the audio session inside the click handler, before the first download.
-      const unlocked=context.resume();
-      unlocked.catch(()=>{});
+      const unlocked=context.resume();unlocked.catch(()=>{});
       const silent=context.createBufferSource();
       silent.buffer=context.createBuffer(1,1,context.sampleRate);
       silent.connect(context.destination);silent.start();
-      ui.status.textContent=model?'Preparing narration…':'Loading the narrator. The first download can take a while.';
-      const voice=await loadModel(token,ui);
-      await unlocked;
-      if(run!==token) return;
+      ui.status.textContent=worker?'Preparing narration…':'Loading the voice in the background. You can keep studying.';
       for(let i=0;i<queue.length;i++){
-        const text=queue[i];
-        const job = pending.catch(()=>{}).then(()=>run===token?voice.generate(text,{voice:VOICE,speed:rate}):null);
-        pending=job;
-        const wav=await job;
-        if(run!==token) return;
-        if(!wav?.audio?.length || !wav.sampling_rate) throw Error('No audio samples');
-        const buffer=context.createBuffer(1,wav.audio.length,wav.sampling_rate);
+        const wav=await render(queue[i],ui);
+        if(run!==token)return;
+        await Promise.race([unlocked,new Promise((_,reject)=>setTimeout(()=>reject(Error('Audio did not start')),2500))]);
+        if(run!==token)return;
+        const buffer=context.createBuffer(1,wav.audio.length,wav.sampleRate);
         buffer.getChannelData(0).set(wav.audio);
         ui.status.textContent='Reading '+(i+1)+' of '+queue.length+'.';
         await new Promise(resolve=>{
           const n=context.createBufferSource();node=n;n.buffer=buffer;n.connect(context.destination);
-          n.onended=()=>{n.disconnect();if(node===n) node=null;resolve();};n.start();
+          n.onended=()=>{n.disconnect();if(node===n)node=null;resolve();};n.start();
         });
       }
-      if(run===token){active=null;ui.halt.disabled=true;ui.status.textContent='Finished reading.';}
+      if(run===token)stop('Finished reading.');
     } catch(err) {
-      if(run!==token)return;
-      stop('The narrator couldn’t start. Check your connection and tap Read Aloud to retry. Your device’s screen reader is still available.');
-      console.warn('Flip & Learn narrator could not start',err?.message);
+      if(run===token)unavailable(ui,parts);
     }
+  }
+  function unavailable(ui,parts){
+    stop('The British voice didn’t start. You can retry, or use your device’s voice below.');
+    if(window.speechSynthesis && window.SpeechSynthesisUtterance){
+      ui.fallback.hidden=false;ui.fallback.onclick=()=>device(ui,parts);
+    }else ui.status.textContent='The British voice didn’t start. You can retry or use your device’s screen reader.';
+  }
+  function device(ui,parts){
+    stop();const token=++run;active=ui;ui.halt.disabled=false;spoken=true;
+    const queue=chunks(parts);let n=0;
+    function next(){
+      if(token!==run)return;
+      if(n>=queue.length){spoken=false;stop('Finished reading with device voice.');return;}
+      const u=new SpeechSynthesisUtterance(queue[n++]);u.lang='en-GB';u.rate=rate;
+      u.onend=next;u.onerror=()=>{if(token===run)stop('Device voice unavailable. Try your screen reader.');};
+      window.speechSynthesis.speak(u);
+    }
+    ui.status.textContent='Reading with device voice.';next();
   }
   const excluded='script, style, template, noscript, audio, video, [hidden], [aria-hidden="true"], .fal-narration, [data-fal-tools], .skip';
   const atomic='button,a,select,input,textarea,summary,h1,h2,h3,h4,h5,h6,p,dt,dd,th,td,[role="timer"]';
@@ -138,7 +181,8 @@
     status.className='fal-voice-status';status.setAttribute('role','status');
     for(const [name,value] of [['Slower',.8],['Steady',.92],['Faster',1.04]])speed.append(new Option(name,value));
     speed.value=String(rate);speedLabel.append(speed);
-    const ui={halt,status};
+    const fallback=element('button','Use device voice instead');fallback.type='button';fallback.hidden=true;
+    const ui={halt,status,fallback};
     play.onclick=()=>start(ui,typeof parts==='function'?parts():parts);
     halt.onclick=()=>stop();
     speed.onchange=()=>{rate=Number(speed.value);document.querySelectorAll('.fal-narration select').forEach(s=>s.value=speed.value);if(active)stop();};
@@ -148,7 +192,7 @@
       focused.onclick=()=>start(ui,lastFocus?.isConnected?visibleParts(lastFocus):[]);
       wrap.append(focused);
     }
-    wrap.append(status);holder.append(wrap);
+    wrap.append(status,fallback);holder.append(wrap);
     return ui;
   }
   document.addEventListener('focusin',e=>{if(e.target.nodeType===1&&!e.target.closest('[data-fal-tools]'))lastFocus=e.target;});
