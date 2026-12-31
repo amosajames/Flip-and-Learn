@@ -1,0 +1,415 @@
+grade,subject,topic_id,topic,new_cards,total_cards
+4,arts,dance,Dance,42,42
+4,arts,media-arts,Media arts,42,42
+4,arts,music,Music,42,42
+4,arts,theater,Theater,42,42
+4,arts,visual-arts,Visual arts,42,42
+4,career,career-exploration,Career exploration,42,42
+4,career,career-portfolios,Career portfolios,42,42
+4,career,communication-teamwork,Communication & teamwork,42,42
+4,cs,data-modeling,Data & modeling,42,42
+4,cs,digital-accessibility,Digital accessibility,42,42
+4,cs,digital-privacy-safety,Digital privacy & safety,42,42
+4,cs,programming-algorithms,Programming & algorithms,42,42
+4,ela,grammar-language,Grammar & language,42,42
+4,ela,informational-reading,Informational reading,42,42
+4,ela,literature,Literature,42,42
+4,ela,writing,Writing,42,42
+4,health,health-media-literacy,Health media literacy,42,42
+4,health,healthy-habits,Healthy habits,42,42
+4,health,mental-well-being,Mental well-being,42,42
+4,health,nutrition,Nutrition,42,42
+4,health,personal-safety,Personal safety,42,42
+4,hss,civics-government,Civics & government,42,42
+4,hss,economics,Economics,42,42
+4,hss,evaluating-sources,Evaluating sources,42,42
+4,hss,geography-maps,Geography & maps,42,42
+4,hss,u-s-history,U.S. history,42,42
+4,hss,world-history,World history,42,42
+4,language,french,French,42,42
+4,language,spanish,Spanish,42,42
+4,math,algebra-functions,Algebra & functions,42,42
+4,math,geometry-measurement,Geometry & measurement,42,42
+4,math,numbers-operations,Numbers & operations,42,42
+4,math,ratios-proportions,Ratios & proportions,42,42
+4,math,statistics-probability,Statistics & probability,42,42
+4,pe,fitness-goals,Fitness & goals,42,42
+4,pe,movement-balance,Movement & balance,42,42
+4,pe,sport-skills-teamwork,Sport skills & teamwork,42,42
+4,science,astronomy,Astronomy,42,42
+4,science,earth-systems-geology,Earth systems & geology,42,42
+4,science,earth-systems-water,Earth systems & water,42,42
+4,science,energy-waves,Energy & waves,42,42
+4,science,engineering-design,Engineering design,42,42
+4,science,forces-motion,Forces & motion,42,42
+4,science,living-things-ecosystems,Living things & ecosystems,42,42
+4,science,matter-materials,Matter & materials,42,42
+4,science,weather-climate,Weather & climate,42,42
+5,arts,dance,Dance,42,42
+5,arts,media-arts,Media arts,42,43
+5,arts,music,Music,42,42
+5,arts,theater,Theater,42,42
+5,arts,visual-arts,Visual arts,42,43
+5,career,career-exploration,Career exploration,42,43
+5,career,career-portfolios,Career portfolios,42,42
+5,career,communication-teamwork,Communication & teamwork,42,43
+5,cs,data-modeling,Data & modeling,42,42
+5,cs,digital-accessibility,Digital accessibility,42,42
+5,cs,digital-privacy-safety,Digital privacy & safety,42,42
+5,cs,programming-algorithms,Programming & algorithms,42,44
+5,ela,grammar-language,Grammar & language,42,43
+5,ela,informational-reading,Informational reading,42,42
+5,ela,literature,Literature,42,44
+5,ela,writing,Writing,42,43
+5,health,health-media-literacy,Health media literacy,42,42
+5,health,healthy-habits,Healthy habits,42,43
+5,health,mental-well-being,Mental well-being,42,42
+5,health,nutrition,Nutrition,42,43
+5,health,personal-safety,Personal safety,42,43
+5,hss,civics-government,Civics & government,42,42
+5,hss,economics,Economics,42,42
+5,hss,evaluating-sources,Evaluating sources,42,42
+5,hss,geography-maps,Geography & maps,42,43
+5,hss,u-s-history,U.S. history,42,43
+5,hss,world-history,World history,42,42
+5,language,french,French,42,43
+5,language,spanish,Spanish,42,43
+5,math,algebra-functions,Algebra & functions,42,42
+5,math,geometry-measurement,Geometry & measurement,42,44
+5,math,numbers-operations,Numbers & operations,42,44
+5,math,ratios-proportions,Ratios & proportions,42,42
+5,math,statistics-probability,Statistics & probability,42,42
+5,pe,fitness-goals,Fitness & goals,42,43
+5,pe,movement-balance,Movement & balance,42,43
+5,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+5,science,astronomy,Astronomy,42,45
+5,science,earth-systems-geology,Earth systems & geology,42,42
+5,science,earth-systems-water,Earth systems & water,42,44
+5,science,energy-waves,Energy & waves,42,42
+5,science,engineering-design,Engineering design,42,42
+5,science,forces-motion,Forces & motion,42,42
+5,science,living-things-ecosystems,Living things & ecosystems,42,44
+5,science,matter-materials,Matter & materials,42,44
+5,science,weather-climate,Weather & climate,42,45
+6,arts,dance,Dance,42,44
+6,arts,media-arts,Media arts,42,42
+6,arts,music,Music,42,44
+6,arts,theater,Theater,42,42
+6,arts,visual-arts,Visual arts,42,42
+6,career,career-exploration,Career exploration,42,43
+6,career,career-portfolios,Career portfolios,42,42
+6,career,communication-teamwork,Communication & teamwork,42,42
+6,cs,data-modeling,Data & modeling,42,44
+6,cs,digital-accessibility,Digital accessibility,42,42
+6,cs,digital-privacy-safety,Digital privacy & safety,42,42
+6,cs,programming-algorithms,Programming & algorithms,42,43
+6,ela,grammar-language,Grammar & language,42,43
+6,ela,informational-reading,Informational reading,42,43
+6,ela,literature,Literature,42,43
+6,ela,writing,Writing,42,43
+6,health,health-media-literacy,Health media literacy,42,43
+6,health,healthy-habits,Healthy habits,42,42
+6,health,mental-well-being,Mental well-being,42,44
+6,health,nutrition,Nutrition,42,42
+6,health,personal-safety,Personal safety,42,42
+6,hss,civics-government,Civics & government,42,42
+6,hss,economics,Economics,42,42
+6,hss,evaluating-sources,Evaluating sources,42,42
+6,hss,geography-maps,Geography & maps,42,43
+6,hss,u-s-history,U.S. history,42,42
+6,hss,world-history,World history,42,43
+6,language,french,French,42,43
+6,language,spanish,Spanish,42,43
+6,math,algebra-functions,Algebra & functions,42,43
+6,math,geometry-measurement,Geometry & measurement,42,42
+6,math,numbers-operations,Numbers & operations,42,43
+6,math,ratios-proportions,Ratios & proportions,42,43
+6,math,statistics-probability,Statistics & probability,42,43
+6,pe,fitness-goals,Fitness & goals,42,42
+6,pe,movement-balance,Movement & balance,42,43
+6,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+6,science,astronomy,Astronomy,42,44
+6,science,earth-systems-geology,Earth systems & geology,42,43
+6,science,earth-systems-water,Earth systems & water,42,42
+6,science,energy-waves,Energy & waves,42,44
+6,science,engineering-design,Engineering design,42,42
+6,science,forces-motion,Forces & motion,42,43
+6,science,living-things-ecosystems,Living things & ecosystems,42,44
+6,science,matter-materials,Matter & materials,42,42
+6,science,weather-climate,Weather & climate,42,46
+7,arts,dance,Dance,42,44
+7,arts,media-arts,Media arts,42,42
+7,arts,music,Music,42,44
+7,arts,theater,Theater,42,42
+7,arts,visual-arts,Visual arts,42,42
+7,career,career-exploration,Career exploration,42,43
+7,career,career-portfolios,Career portfolios,42,42
+7,career,communication-teamwork,Communication & teamwork,42,43
+7,cs,data-modeling,Data & modeling,42,44
+7,cs,digital-accessibility,Digital accessibility,42,42
+7,cs,digital-privacy-safety,Digital privacy & safety,42,42
+7,cs,programming-algorithms,Programming & algorithms,42,43
+7,ela,grammar-language,Grammar & language,42,43
+7,ela,informational-reading,Informational reading,42,43
+7,ela,literature,Literature,42,43
+7,ela,writing,Writing,42,43
+7,health,health-media-literacy,Health media literacy,42,43
+7,health,healthy-habits,Healthy habits,42,42
+7,health,mental-well-being,Mental well-being,42,44
+7,health,nutrition,Nutrition,42,42
+7,health,personal-safety,Personal safety,42,42
+7,hss,civics-government,Civics & government,42,42
+7,hss,economics,Economics,42,42
+7,hss,evaluating-sources,Evaluating sources,42,42
+7,hss,geography-maps,Geography & maps,42,42
+7,hss,u-s-history,U.S. history,42,42
+7,hss,world-history,World history,42,44
+7,language,french,French,42,43
+7,language,spanish,Spanish,42,43
+7,math,algebra-functions,Algebra & functions,42,43
+7,math,geometry-measurement,Geometry & measurement,42,42
+7,math,numbers-operations,Numbers & operations,42,43
+7,math,ratios-proportions,Ratios & proportions,42,43
+7,math,statistics-probability,Statistics & probability,42,43
+7,pe,fitness-goals,Fitness & goals,42,42
+7,pe,movement-balance,Movement & balance,42,43
+7,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+7,science,astronomy,Astronomy,42,44
+7,science,earth-systems-geology,Earth systems & geology,42,43
+7,science,earth-systems-water,Earth systems & water,42,42
+7,science,energy-waves,Energy & waves,42,44
+7,science,engineering-design,Engineering design,42,42
+7,science,forces-motion,Forces & motion,42,43
+7,science,living-things-ecosystems,Living things & ecosystems,42,44
+7,science,matter-materials,Matter & materials,42,42
+7,science,weather-climate,Weather & climate,42,46
+8,arts,dance,Dance,42,44
+8,arts,media-arts,Media arts,42,42
+8,arts,music,Music,42,44
+8,arts,theater,Theater,42,42
+8,arts,visual-arts,Visual arts,42,42
+8,career,career-exploration,Career exploration,42,43
+8,career,career-portfolios,Career portfolios,42,42
+8,career,communication-teamwork,Communication & teamwork,42,42
+8,cs,data-modeling,Data & modeling,42,44
+8,cs,digital-accessibility,Digital accessibility,42,42
+8,cs,digital-privacy-safety,Digital privacy & safety,42,42
+8,cs,programming-algorithms,Programming & algorithms,42,43
+8,ela,grammar-language,Grammar & language,42,43
+8,ela,informational-reading,Informational reading,42,42
+8,ela,literature,Literature,42,44
+8,ela,writing,Writing,42,43
+8,health,health-media-literacy,Health media literacy,42,43
+8,health,healthy-habits,Healthy habits,42,42
+8,health,mental-well-being,Mental well-being,42,44
+8,health,nutrition,Nutrition,42,42
+8,health,personal-safety,Personal safety,42,42
+8,hss,civics-government,Civics & government,42,44
+8,hss,economics,Economics,42,42
+8,hss,evaluating-sources,Evaluating sources,42,42
+8,hss,geography-maps,Geography & maps,42,42
+8,hss,u-s-history,U.S. history,42,42
+8,hss,world-history,World history,42,42
+8,language,french,French,42,43
+8,language,spanish,Spanish,42,43
+8,math,algebra-functions,Algebra & functions,42,43
+8,math,geometry-measurement,Geometry & measurement,42,43
+8,math,numbers-operations,Numbers & operations,42,43
+8,math,ratios-proportions,Ratios & proportions,42,42
+8,math,statistics-probability,Statistics & probability,42,43
+8,pe,fitness-goals,Fitness & goals,42,42
+8,pe,movement-balance,Movement & balance,42,43
+8,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+8,science,astronomy,Astronomy,42,44
+8,science,earth-systems-geology,Earth systems & geology,42,43
+8,science,earth-systems-water,Earth systems & water,42,42
+8,science,energy-waves,Energy & waves,42,44
+8,science,engineering-design,Engineering design,42,42
+8,science,forces-motion,Forces & motion,42,43
+8,science,living-things-ecosystems,Living things & ecosystems,42,44
+8,science,matter-materials,Matter & materials,42,42
+8,science,weather-climate,Weather & climate,42,46
+9,arts,dance,Dance,42,42
+9,arts,media-arts,Media arts,42,43
+9,arts,music,Music,42,42
+9,arts,theater,Theater,42,43
+9,arts,visual-arts,Visual arts,42,42
+9,career,career-exploration,Career exploration,42,44
+9,career,career-portfolios,Career portfolios,42,43
+9,career,communication-teamwork,Communication & teamwork,42,43
+9,cs,data-modeling,Data & modeling,42,43
+9,cs,digital-accessibility,Digital accessibility,42,43
+9,cs,digital-privacy-safety,Digital privacy & safety,42,43
+9,cs,programming-algorithms,Programming & algorithms,42,42
+9,ela,grammar-language,Grammar & language,42,43
+9,ela,informational-reading,Informational reading,42,43
+9,ela,literature,Literature,42,43
+9,ela,writing,Writing,42,43
+9,health,health-media-literacy,Health media literacy,42,43
+9,health,healthy-habits,Healthy habits,42,42
+9,health,mental-well-being,Mental well-being,42,43
+9,health,nutrition,Nutrition,42,42
+9,health,personal-safety,Personal safety,42,42
+9,hss,civics-government,Civics & government,42,42
+9,hss,economics,Economics,42,42
+9,hss,evaluating-sources,Evaluating sources,42,43
+9,hss,geography-maps,Geography & maps,42,43
+9,hss,u-s-history,U.S. history,42,42
+9,hss,world-history,World history,42,42
+9,language,french,French,42,44
+9,language,spanish,Spanish,42,44
+9,math,algebra-functions,Algebra & functions,42,45
+9,math,geometry-measurement,Geometry & measurement,42,42
+9,math,numbers-operations,Numbers & operations,42,42
+9,math,ratios-proportions,Ratios & proportions,42,42
+9,math,statistics-probability,Statistics & probability,42,43
+9,pe,fitness-goals,Fitness & goals,42,44
+9,pe,movement-balance,Movement & balance,42,42
+9,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+9,science,astronomy,Astronomy,42,45
+9,science,earth-systems-geology,Earth systems & geology,42,42
+9,science,earth-systems-water,Earth systems & water,42,42
+9,science,energy-waves,Energy & waves,42,44
+9,science,engineering-design,Engineering design,42,43
+9,science,forces-motion,Forces & motion,42,43
+9,science,living-things-ecosystems,Living things & ecosystems,42,44
+9,science,matter-materials,Matter & materials,42,42
+9,science,weather-climate,Weather & climate,42,45
+10,arts,dance,Dance,42,42
+10,arts,media-arts,Media arts,42,43
+10,arts,music,Music,42,42
+10,arts,theater,Theater,42,43
+10,arts,visual-arts,Visual arts,42,42
+10,career,career-exploration,Career exploration,42,44
+10,career,career-portfolios,Career portfolios,42,43
+10,career,communication-teamwork,Communication & teamwork,42,43
+10,cs,data-modeling,Data & modeling,42,43
+10,cs,digital-accessibility,Digital accessibility,42,43
+10,cs,digital-privacy-safety,Digital privacy & safety,42,43
+10,cs,programming-algorithms,Programming & algorithms,42,42
+10,ela,grammar-language,Grammar & language,42,43
+10,ela,informational-reading,Informational reading,42,44
+10,ela,literature,Literature,42,42
+10,ela,writing,Writing,42,43
+10,health,health-media-literacy,Health media literacy,42,43
+10,health,healthy-habits,Healthy habits,42,42
+10,health,mental-well-being,Mental well-being,42,43
+10,health,nutrition,Nutrition,42,42
+10,health,personal-safety,Personal safety,42,42
+10,hss,civics-government,Civics & government,42,42
+10,hss,economics,Economics,42,42
+10,hss,evaluating-sources,Evaluating sources,42,42
+10,hss,geography-maps,Geography & maps,42,42
+10,hss,u-s-history,U.S. history,42,42
+10,hss,world-history,World history,42,44
+10,language,french,French,42,44
+10,language,spanish,Spanish,42,44
+10,math,algebra-functions,Algebra & functions,42,43
+10,math,geometry-measurement,Geometry & measurement,42,44
+10,math,numbers-operations,Numbers & operations,42,42
+10,math,ratios-proportions,Ratios & proportions,42,42
+10,math,statistics-probability,Statistics & probability,42,43
+10,pe,fitness-goals,Fitness & goals,42,44
+10,pe,movement-balance,Movement & balance,42,42
+10,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+10,science,astronomy,Astronomy,42,45
+10,science,earth-systems-geology,Earth systems & geology,42,42
+10,science,earth-systems-water,Earth systems & water,42,42
+10,science,energy-waves,Energy & waves,42,44
+10,science,engineering-design,Engineering design,42,43
+10,science,forces-motion,Forces & motion,42,43
+10,science,living-things-ecosystems,Living things & ecosystems,42,44
+10,science,matter-materials,Matter & materials,42,42
+10,science,weather-climate,Weather & climate,42,45
+11,arts,dance,Dance,42,42
+11,arts,media-arts,Media arts,42,43
+11,arts,music,Music,42,42
+11,arts,theater,Theater,42,43
+11,arts,visual-arts,Visual arts,42,42
+11,career,career-exploration,Career exploration,42,44
+11,career,career-portfolios,Career portfolios,42,43
+11,career,communication-teamwork,Communication & teamwork,42,43
+11,cs,data-modeling,Data & modeling,42,43
+11,cs,digital-accessibility,Digital accessibility,42,43
+11,cs,digital-privacy-safety,Digital privacy & safety,42,43
+11,cs,programming-algorithms,Programming & algorithms,42,42
+11,ela,grammar-language,Grammar & language,42,42
+11,ela,informational-reading,Informational reading,42,44
+11,ela,literature,Literature,42,42
+11,ela,writing,Writing,42,44
+11,health,health-media-literacy,Health media literacy,42,43
+11,health,healthy-habits,Healthy habits,42,42
+11,health,mental-well-being,Mental well-being,42,43
+11,health,nutrition,Nutrition,42,42
+11,health,personal-safety,Personal safety,42,42
+11,hss,civics-government,Civics & government,42,42
+11,hss,economics,Economics,42,42
+11,hss,evaluating-sources,Evaluating sources,42,42
+11,hss,geography-maps,Geography & maps,42,42
+11,hss,u-s-history,U.S. history,42,44
+11,hss,world-history,World history,42,42
+11,language,french,French,42,44
+11,language,spanish,Spanish,42,44
+11,math,algebra-functions,Algebra & functions,42,46
+11,math,geometry-measurement,Geometry & measurement,42,42
+11,math,numbers-operations,Numbers & operations,42,42
+11,math,ratios-proportions,Ratios & proportions,42,42
+11,math,statistics-probability,Statistics & probability,42,42
+11,pe,fitness-goals,Fitness & goals,42,44
+11,pe,movement-balance,Movement & balance,42,42
+11,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+11,science,astronomy,Astronomy,42,45
+11,science,earth-systems-geology,Earth systems & geology,42,42
+11,science,earth-systems-water,Earth systems & water,42,42
+11,science,energy-waves,Energy & waves,42,44
+11,science,engineering-design,Engineering design,42,43
+11,science,forces-motion,Forces & motion,42,43
+11,science,living-things-ecosystems,Living things & ecosystems,42,44
+11,science,matter-materials,Matter & materials,42,42
+11,science,weather-climate,Weather & climate,42,45
+12,arts,dance,Dance,42,42
+12,arts,media-arts,Media arts,42,43
+12,arts,music,Music,42,42
+12,arts,theater,Theater,42,43
+12,arts,visual-arts,Visual arts,42,42
+12,career,career-exploration,Career exploration,42,44
+12,career,career-portfolios,Career portfolios,42,43
+12,career,communication-teamwork,Communication & teamwork,42,43
+12,cs,data-modeling,Data & modeling,42,43
+12,cs,digital-accessibility,Digital accessibility,42,43
+12,cs,digital-privacy-safety,Digital privacy & safety,42,43
+12,cs,programming-algorithms,Programming & algorithms,42,42
+12,ela,grammar-language,Grammar & language,42,43
+12,ela,informational-reading,Informational reading,42,44
+12,ela,literature,Literature,42,42
+12,ela,writing,Writing,42,43
+12,health,health-media-literacy,Health media literacy,42,43
+12,health,healthy-habits,Healthy habits,42,42
+12,health,mental-well-being,Mental well-being,42,43
+12,health,nutrition,Nutrition,42,42
+12,health,personal-safety,Personal safety,42,42
+12,hss,civics-government,Civics & government,42,43
+12,hss,economics,Economics,42,43
+12,hss,evaluating-sources,Evaluating sources,42,42
+12,hss,geography-maps,Geography & maps,42,42
+12,hss,u-s-history,U.S. history,42,42
+12,hss,world-history,World history,42,42
+12,language,french,French,42,44
+12,language,spanish,Spanish,42,44
+12,math,algebra-functions,Algebra & functions,42,44
+12,math,geometry-measurement,Geometry & measurement,42,42
+12,math,numbers-operations,Numbers & operations,42,42
+12,math,ratios-proportions,Ratios & proportions,42,42
+12,math,statistics-probability,Statistics & probability,42,44
+12,pe,fitness-goals,Fitness & goals,42,44
+12,pe,movement-balance,Movement & balance,42,42
+12,pe,sport-skills-teamwork,Sport skills & teamwork,42,43
+12,science,astronomy,Astronomy,42,45
+12,science,earth-systems-geology,Earth systems & geology,42,42
+12,science,earth-systems-water,Earth systems & water,42,42
+12,science,energy-waves,Energy & waves,42,44
+12,science,engineering-design,Engineering design,42,43
+12,science,forces-motion,Forces & motion,42,43
+12,science,living-things-ecosystems,Living things & ecosystems,42,44
+12,science,matter-materials,Matter & materials,42,42
+12,science,weather-climate,Weather & climate,42,45

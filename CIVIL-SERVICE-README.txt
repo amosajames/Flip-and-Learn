@@ -1,0 +1,8 @@
+FLIP & LEARN — COUNTY AND CALIFORNIA STATE DEPARTMENTAL EXAMS
+Prepared for Amos James. 106 LA County questions across 11 domains and 84 California State questions across 7 domains. 24 classification guides based on verified official recruitment bulletins and education resources. These are independently authored practice questions, not actual restricted examination items. Specific exam methods, timings, eligibility, and scoring vary by role; candidates must consult the current official bulletin. Training-and-experience and structured interview guides require truthful individual evidence, not memorized answers.
+
+Features: Roles and exam guides; study cards categorized by skill and difficulty; original multiple-choice practice; Full Explanation and Learn More with official sources; mixed or skill-filtered mock exams of 10, 20 or 40 questions when enough cards are available; optional timer; self-contained prerecorded Read Aloud; missed-card review.
+
+Installation: Extract the combined ZIP into the existing Flip-and-Learn repository root, preserving folders. Merge new clips with the existing clips folder; do not remove existing files. Only exam-hub.html is an existing file replacement; all other files are additions. All three new tracks (Naturalization, LA County, California State) will then appear in the existing catalog. Do not upload the ZIP itself as the application. Review and commit in GitHub when ready.
+
+Primary reference links: LA County Department of Human Resources Job Search Toolkit https://hr.lacounty.gov/job-search-toolkit/ ; California State CalCareers exam steps https://calcareers.ca.gov/CalHRPublic/Landing/Jobs/Steps.aspx?step=3 ; individual position guide and explanation links in the application.
